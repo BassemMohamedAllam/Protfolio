@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khemet — Enter the Sanctuary</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <div class="toast-gold" id="toastGold" role="alert" aria-live="polite" aria-atomic="true">
+    <i class="toast-icon fa-solid fa-ankh" aria-hidden="true"></i>
+    <span id="toastMsg">The gates open for you.</span>
+  </div>
+
+  <div class="auth-page">
+
+    <div class="auth-left" aria-hidden="true">
+      <div class="auth-left-bg"></div>
+      <div class="auth-left-content">
+        <p class="auth-left-quote">
+          "The secret of life is to have a task — something you bring everything to, every minute of every day for the rest of your life."
+        </p>
+        <div class="auth-left-attr">𓂀 &nbsp; Howard Carter, Valley of the Kings, 1922</div>
+      </div>
+    </div>
+
+    <div class="auth-right">
+
+      <a href="index.html" class="auth-back-link" aria-label="Back to home">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+        <span>Back to Khemet</span>
+      </a>
+
+      <div class="auth-logo">
+        <i class="fa-solid fa-ankh" aria-hidden="true"></i>
+        Khemet
+      </div>
+
+      <h1 class="auth-title" id="authTitle">Enter the Sanctuary</h1>
+      <p class="auth-sub" id="authSub">Welcome back, traveller. The sands remember you.</p>
+
+      <div class="auth-tabs" role="tablist" aria-label="Authentication options">
+        <button class="auth-tab active" id="tabLogin"
+                role="tab" aria-selected="true" aria-controls="loginForm"
+                onclick="switchTab('login')">Sign In</button>
+        <button class="auth-tab" id="tabSignup"
+                role="tab" aria-selected="false" aria-controls="signupForm"
+                onclick="switchTab('signup')">Create Account</button>
+      </div>
+
+      <form id="loginForm" novalidate autocomplete="off" role="tabpanel" aria-labelledby="tabLogin">
+        <div class="float-group">
+          <input type="email" class="float-input" id="loginEmail" placeholder=" " autocomplete="username" />
+          <label class="float-label" for="loginEmail">Email Address</label>
+          <i class="float-icon fa-solid fa-envelope" aria-hidden="true"></i>
+          <div class="field-error" id="loginEmailErr" role="alert">Please enter a valid email address.</div>
+        </div>
+
+        <div class="float-group">
+          <input type="password" class="float-input" id="loginPassword" placeholder=" " autocomplete="current-password" />
+          <label class="float-label" for="loginPassword">Password</label>
+          <i class="float-icon fa-solid fa-lock" aria-hidden="true"></i>
+          <div class="field-error" id="loginPasswordErr" role="alert">Password cannot be empty.</div>
+        </div>
+
+        <div class="auth-actions">
+          <label class="remember-me" style="cursor:pointer;">
+            <input type="checkbox" id="rememberMe" style="accent-color:var(--gold);" /> Remember Journey
+          </label>
+          <a href="#" class="forgot-link">Loss of Scroll?</a>
+        </div>
+
+        <button type="button" class="btn-auth" id="loginBtn" onclick="handleLogin()">
+          <span>Cross the Threshold</span>
+        </button>
+      </form>
+
+      <form id="signupForm" novalidate autocomplete="off" role="tabpanel" aria-labelledby="tabSignup" style="display:none;">
+        <div class="float-group">
+          <input type="text" class="float-input" id="signupName" placeholder=" " />
+          <label class="float-label" for="signupName">Traveller Name</label>
+          <i class="float-icon fa-solid fa-user" aria-hidden="true"></i>
+        </div>
+
+        <div class="float-group">
+          <input type="email" class="float-input" id="signupEmail" placeholder=" " />
+          <label class="float-label" for="signupEmail">Email Address</label>
+          <i class="float-icon fa-solid fa-envelope" aria-hidden="true"></i>
+        </div>
+
+        <div class="float-group">
+          <input type="password" class="float-input" id="signupPassword" placeholder=" " />
+          <label class="float-label" for="signupPassword">Password</label>
+          <i class="float-icon fa-solid fa-lock" aria-hidden="true"></i>
+        </div>
+
+        <div class="auth-actions">
+          <label class="remember-me" style="cursor:pointer;">
+            <input type="checkbox" id="acceptTerms" style="accent-color:var(--gold);" /> Accept Terms of Journey
+          </label>
+        </div>
+
+        <button type="button" class="btn-auth" id="signupBtn" onclick="handleSignup()">
+          <span>Join the Expedition</span>
+        </button>
+      </form>
+
+      <div class="auth-divider">Or Align via Celestial Nodes</div>
+      <div class="social-group">
+        <button class="social-btn"><i class="fa-brands fa-google"></i> Google</button>
+        <button class="social-btn"><i class="fa-brands fa-apple"></i> Apple</button>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="logoutOverlay" role="status" aria-live="polite">
+    <div class="logout-icon"><i class="fa-solid fa-ankh" aria-hidden="true"></i></div>
+    <div class="logout-text">Sealing the Sanctuary</div>
+    <div class="logout-subtext">Until we meet again…</div>
+  </div>
+
+  <script>
+    const cursor = document.getElementById('cursor');
+    const cursorRing = document.getElementById('cursor-ring');
+    document.addEventListener('mousemove', (e) => {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top = e.clientY + 'px';
+      setTimeout(() => {
+        cursorRing.style.left = e.clientX + 'px';
+        cursorRing.style.top = e.clientY + 'px';
+      }, 400 - 350);
+    });
+
+    function switchTab(tab) {
+      const loginForm = document.getElementById('loginForm');
+      const signupForm = document.getElementById('signupForm');
+      const tabLogin = document.getElementById('tabLogin');
+      const tabSignup = document.getElementById('tabSignup');
+      const title = document.getElementById('authTitle');
+      const sub = document.getElementById('authSub');
+
+      if (tab === 'login') {
+        loginForm.style.display = 'block';
+        signupForm.style.display = 'none';
+        tabLogin.classList.add('active');
+        tabSignup.classList.remove('active');
+        title.innerText = 'Enter the Sanctuary';
+        sub.innerText = 'Welcome back, traveller. The sands remember you.';
+      } else {
+        loginForm.style.display = 'none';
+        signupForm.style.display = 'block';
+        tabLogin.classList.remove('active');
+        tabSignup.classList.add('active');
+        title.innerText = 'Initiate the Odyssey';
+        sub.innerText = 'Claim your scroll and engrave your name into eternity.';
+      }
+    }
+
+    document.querySelectorAll('button, a, input').forEach(el => {
+      el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+    });
+  </script>
+</body>
+</html>

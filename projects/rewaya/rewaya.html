@@ -1,0 +1,2015 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rewaya Majestic Resort </title>
+<link rel="short icon" href="1.jfif" type="icon/img">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+
+:root,
+[data-theme="dark"] {
+  /* Base surfaces */
+  --bg-base:      #12161A;
+  --bg-panel:     #1E2328;
+  --bg-marine:    #092431;
+  --bg-card:      #1E2328;
+  --bg-footer:    #080D10;
+
+  /* Typography */
+  --text-primary: #F0EBE0;
+  --text-body:    #9DAAB8;
+  --text-muted:   #637280;
+
+  /* Accents */
+  --gold:         #D4AF37;
+  --gold-light:   #E8CC6A;
+  --gold-pale:    rgba(212,175,55,0.12);
+
+  /* Borders */
+  --border:       rgba(212,175,55,0.15);
+  --border-light: rgba(255,255,255,0.07);
+
+  /* Nav */
+  --nav-scrolled-bg: rgba(18,22,26,0.93);
+  --nav-text:        rgba(255,255,255,0.78);
+
+  /* Booking widget */
+  --widget-bg:    rgba(9,36,49,0.72);
+  --input-bg:     rgba(255,255,255,0.06);
+  --input-border: rgba(255,255,255,0.12);
+  --input-color:  #F0EBE0;
+
+  /* Preloader/overlays */
+  --preloader-bg: #0B1C25;
+
+  /* Section title color */
+  --section-title-color: #F0EBE0;
+
+  /* About section bg */
+  --about-bg: #1E2328;
+  --about-frame-border: rgba(212,175,55,0.25);
+  --about-frame-star-bg: #1E2328;
+  --about-arabic: #E8CC6A;
+  --about-stat-num: #E8CC6A;
+  --about-body-color: rgba(255,255,255,0.7);
+
+  /* Chapter cards */
+  --chapter-title: #F0EBE0;
+  --chapter-desc:  #9DAAB8;
+  --chapter-shadow: rgba(0,0,0,0.4);
+
+  /* Testi section */
+  --testi-bg: #12161A;
+  --testi-quote: rgba(255,255,255,0.72);
+  --testi-author: #D4AF37;
+
+  /* Gallery */
+  --gallery-bg: #1E2328;
+
+  /* Transitions */
+  --transition-theme: all 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="light"] {
+  --bg-base:      #FBF9F4;
+  --bg-panel:     #F5F0E6;
+  --bg-marine:    #EAE4D4;
+  --bg-card:      #FFFFFF;
+  --bg-footer:    #0B3D54;
+
+  --text-primary: #0B3D54;
+  --text-body:    #3A4A5A;
+  --text-muted:   #6B7280;
+
+  --gold:         #B8921C;
+  --gold-light:   #C9A030;
+  --gold-pale:    rgba(184,146,28,0.1);
+
+  --border:       rgba(11,61,84,0.15);
+  --border-light: rgba(11,61,84,0.08);
+
+  --nav-scrolled-bg: rgba(251,249,244,0.93);
+  --nav-text:        rgba(11,61,84,0.85);
+
+  --widget-bg:    rgba(255,255,255,0.78);
+  --input-bg:     rgba(11,61,84,0.04);
+  --input-border: rgba(11,61,84,0.18);
+  --input-color:  #0B3D54;
+
+  --preloader-bg: #0B3D54;
+
+  --section-title-color: #0B3D54;
+
+  --about-bg: #F5F0E6;
+  --about-frame-border: rgba(11,61,84,0.2);
+  --about-frame-star-bg: #F5F0E6;
+  --about-arabic: #0B3D54;
+  --about-stat-num: #0B3D54;
+  --about-body-color: #3A4A5A;
+
+  --chapter-title: #0B3D54;
+  --chapter-desc:  #3A4A5A;
+  --chapter-shadow: rgba(11,61,84,0.12);
+
+  --testi-bg: #FBF9F4;
+  --testi-quote: #3A4A5A;
+  --testi-author: #0B3D54;
+
+  --gallery-bg: #F5F0E6;
+}
+
+/* =============================================
+   EASE TOKENS
+   ============================================= */
+:root {
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sub:     'Cormorant Garamond', Georgia, serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+  --ease-silk: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+/* =============================================
+   RESET & BASE
+   ============================================= */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg-base);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: var(--transition-theme);
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; }
+
+/* =============================================
+   PRELOADER
+   ============================================= */
+#preloader {
+  position: fixed;
+  inset: 0;
+  background: var(--preloader-bg);
+  z-index: 99998;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  transition: opacity 0.8s var(--ease-silk), visibility 0.8s;
+}
+#preloader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+
+.preloader-arch {
+  width: 120px; height: 140px;
+  border: 2px solid rgba(212,175,55,0.4);
+  border-radius: 60px 60px 0 0;
+  position: relative;
+  animation: archPulse 2s ease-in-out infinite;
+}
+.preloader-arch::before {
+  content: '';
+  position: absolute;
+  inset: 12px 12px 0;
+  border: 1px solid rgba(212,175,55,0.25);
+  border-radius: 50px 50px 0 0;
+  animation: archPulse 2s ease-in-out infinite 0.3s;
+}
+.preloader-arch::after {
+  content: '✦';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--gold);
+  font-size: 1.4rem;
+  animation: starSpin 3s linear infinite;
+}
+@keyframes archPulse {
+  0%, 100% { border-color: rgba(212,175,55,0.3); }
+  50% { border-color: rgba(212,175,55,0.8); }
+}
+@keyframes starSpin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+.preloader-text {
+  font-family: var(--font-sub);
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  font-weight: 300;
+  letter-spacing: 0.25em;
+  background: linear-gradient(90deg, #F5EDD8 0%, #D4AF37 50%, #F5EDD8 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmerText 2.5s linear infinite;
+}
+@keyframes shimmerText {
+  from { background-position: 200% center; }
+  to   { background-position: -200% center; }
+}
+.preloader-bar {
+  width: 200px; height: 1px;
+  background: rgba(255,255,255,0.1);
+  position: relative; overflow: hidden;
+}
+.preloader-bar::after {
+  content: '';
+  position: absolute;
+  left: -100%; top: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+  animation: barSweep 1.8s ease-in-out infinite;
+}
+@keyframes barSweep {
+  from { left: -100%; }
+  to   { left: 100%; }
+}
+
+/* =============================================
+   NAVBAR
+   ============================================= */
+#navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  padding: 1.4rem 2rem;
+  transition: background 0.4s var(--ease-silk), padding 0.4s var(--ease-silk), backdrop-filter 0.4s, box-shadow 0.4s;
+}
+#navbar.scrolled {
+  background: var(--nav-scrolled-bg);
+  backdrop-filter: blur(20px) saturate(180%);
+  padding: 0.9rem 2rem;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 4px 32px rgba(0,0,0,0.15);
+}
+.nav-brand {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+  transition: var(--transition-theme);
+}
+[data-theme="light"] .nav-brand { color: var(--text-primary); }
+.nav-brand span { color: var(--gold); }
+
+.nav-links { display: flex; gap: 2.2rem; align-items: center; list-style: none; }
+.nav-links a {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--nav-text);
+  position: relative;
+  transition: color 0.3s;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px; left: 0;
+  width: 0; height: 1px;
+  background: var(--gold);
+  transition: width 0.35s var(--ease-silk);
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-links a:hover::after { width: 100%; }
+.nav-cta {
+  font-size: 0.73rem !important;
+  font-weight: 600 !important;
+  padding: 0.55rem 1.3rem !important;
+  border: 1px solid var(--gold) !important;
+  color: var(--gold) !important;
+  border-radius: 2px;
+  transition: background 0.3s, color 0.3s !important;
+}
+.nav-cta:hover { background: var(--gold) !important; color: #0B3D54 !important; }
+.nav-cta::after { display: none !important; }
+
+/* Theme toggle */
+.theme-toggle {
+  display: flex; align-items: center; gap: 0.55rem;
+  background: var(--gold-pale);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 0.35rem 0.75rem;
+  cursor: pointer;
+  transition: var(--transition-theme);
+  flex-shrink: 0;
+}
+.theme-toggle:hover { border-color: var(--gold); }
+.theme-toggle .toggle-track {
+  width: 34px; height: 18px;
+  background: rgba(212,175,55,0.25);
+  border-radius: 9px;
+  position: relative;
+  transition: background 0.3s;
+}
+.theme-toggle .toggle-thumb {
+  position: absolute;
+  top: 2px; left: 2px;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: var(--gold);
+  transition: transform 0.35s var(--ease-bounce);
+}
+[data-theme="light"] .theme-toggle .toggle-thumb { transform: translateX(16px); }
+.theme-icon { font-size: 0.78rem; color: var(--gold); transition: var(--transition-theme); }
+
+/* Download button */
+.btn-download {
+  display: none; align-items: center; gap: 0.4rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.65);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.3s;
+  flex-shrink: 0;
+}
+[data-theme="light"] .btn-download {
+  border-color: var(--border);
+  color: var(--text-muted);
+}
+.btn-download:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: var(--gold-pale);
+}
+
+/* Mobile toggler */
+.nav-toggler {
+  background: none; border: none;
+  color: rgba(255,255,255,0.8);
+  font-size: 1.25rem;
+  display: none;
+  padding: 0.25rem;
+  transition: color 0.3s;
+}
+[data-theme="light"] .nav-toggler { color: var(--text-primary); }
+@media (max-width: 991px) {
+  .nav-toggler { display: block; }
+  .nav-links-wrap {
+    display: none;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: var(--nav-scrolled-bg);
+    backdrop-filter: blur(20px);
+    padding: 1.25rem 2rem;
+    border-top: 1px solid var(--border);
+  }
+  .nav-links-wrap.open { display: block; }
+  .nav-links { flex-direction: column; gap: 1rem; }
+  .nav-right { gap: 0.75rem !important; }
+  .btn-download span { display: none; }
+}
+
+/* =============================================
+   HERO
+   ============================================= */
+#hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.hero-img-bg {
+  position: absolute; inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.04);
+  transition: transform 8s ease;
+  z-index: 0;
+}
+#hero:hover .hero-img-bg { transform: scale(1); }
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom,
+    rgba(9,36,49,0.72) 0%,
+    rgba(9,36,49,0.55) 40%,
+    rgba(9,36,49,0.85) 100%);
+  z-index: 1;
+}
+canvas#hero-canvas {
+  position: absolute; inset: 0;
+  z-index: 2; opacity: 0.45; pointer-events: none;
+}
+
+.hero-content {
+  position: relative; z-index: 3;
+  text-align: center;
+  padding: 2rem;
+  max-width: 960px;
+  width: 100%;
+}
+.hero-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.45em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.25rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s var(--ease-silk) 1.4s forwards;
+}
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7.5vw, 7rem);
+  font-weight: 900;
+  line-height: 1.0;
+  color: #fff;
+  margin-bottom: 0.4rem;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 1.1s var(--ease-silk) 1.6s forwards;
+  text-shadow: 0 4px 30px rgba(0,0,0,0.4);
+}
+.hero-title em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold-light);
+  font-size: 0.65em;
+}
+.hero-subtitle {
+  font-family: var(--font-sub);
+  font-size: clamp(1.05rem, 2.5vw, 1.4rem);
+  font-weight: 300;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 0.06em;
+  margin: 1.25rem auto 2rem;
+  max-width: 560px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s var(--ease-silk) 1.9s forwards;
+}
+
+/* ── BOOKING WIDGET ── */
+.hero-widget {
+  background: var(--widget-bg);
+  backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(212,175,55,0.25);
+  border-radius: 8px;
+  padding: 1.75rem 2rem;
+  max-width: 780px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 1s var(--ease-silk) 2.2s forwards;
+}
+.widget-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+.widget-input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 3px;
+  color: var(--input-color);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.3s;
+  -webkit-appearance: none;
+}
+.widget-input:focus { border-color: var(--gold); }
+.widget-input option { background: #12161A; color: #F0EBE0; }
+[data-theme="light"] .widget-input option { background: #FBF9F4; color: #0B3D54; }
+
+/* Gold liquid-pulse CTA */
+.btn-story {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+  padding: 1rem 2.4rem;
+  background: var(--gold);
+  color: #0B3D54;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 3px;
+  position: relative;
+  overflow: hidden;
+  transition: color 0.3s, box-shadow 0.35s, transform 0.2s;
+  width: 100%;
+}
+.btn-story::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: #0B3D54;
+  transform: translateX(-101%);
+  transition: transform 0.45s var(--ease-silk);
+  z-index: 0;
+}
+.btn-story:hover { color: var(--gold); box-shadow: 0 8px 40px rgba(212,175,55,0.4); transform: translateY(-1px); }
+.btn-story:hover::before { transform: translateX(0); }
+.btn-story span { position: relative; z-index: 1; }
+
+/* Pulse ring animation on CTA */
+@keyframes pulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(212,175,55,0.5); }
+  70% { box-shadow: 0 0 0 16px rgba(212,175,55,0); }
+  100% { box-shadow: 0 0 0 0 rgba(212,175,55,0); }
+}
+.btn-story { animation: pulseRing 2.5s ease-out 4s 4; }
+
+.hero-scroll-hint {
+  position: absolute;
+  bottom: 2.5rem; left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+  opacity: 0;
+  animation: fadeIn 1s ease 3.5s forwards;
+}
+.scroll-line {
+  width: 1px; height: 55px;
+  background: linear-gradient(to bottom, rgba(212,175,55,0.8), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.3; transform: scaleY(1); }
+  50% { opacity: 1; transform: scaleY(0.7); }
+}
+.scroll-label { font-size: 0.62rem; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+
+@keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeIn { to { opacity: 1; } }
+
+/* Ornament line */
+.ornament {
+  display: flex; align-items: center; gap: 1rem;
+  color: var(--gold);
+  font-size: 0.68rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+.ornament::before, .ornament::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+/* =============================================
+   SECTION COMMONS
+   ============================================= */
+.section-pad { padding: 7rem 0; }
+.section-pad-sm { padding: 5rem 0; }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s var(--ease-silk), transform 0.8s var(--ease-silk);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.12s; }
+.reveal-delay-2 { transition-delay: 0.25s; }
+.reveal-delay-3 { transition-delay: 0.38s; }
+.reveal-delay-4 { transition-delay: 0.52s; }
+
+.section-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 0.75rem;
+  transition: var(--transition-theme);
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--section-title-color);
+  transition: var(--transition-theme);
+}
+.section-title.light { color: #fff; }
+
+.divider-gold {
+  width: 60px; height: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  margin: 1.4rem 0;
+  border-radius: 2px;
+  transition: var(--transition-theme);
+}
+.divider-gold.centered { margin: 1.4rem auto; }
+
+/* =============================================
+   ABOUT
+   ============================================= */
+#about {
+  background: var(--about-bg);
+  position: relative; overflow: hidden;
+  transition: var(--transition-theme);
+}
+#about::before {
+  content: 'ر';
+  position: absolute;
+  right: -0.05em; top: 50%;
+  transform: translateY(-50%);
+  font-family: Georgia, serif;
+  font-size: 28vw;
+  line-height: 1;
+  color: rgba(212,175,55,0.045);
+  pointer-events: none; user-select: none;
+}
+.about-arch-frame {
+  position: relative;
+  padding: 3.5rem 2.5rem;
+  border: 1px solid var(--about-frame-border);
+  border-radius: 180px 180px 8px 8px;
+  background: linear-gradient(170deg, var(--gold-pale) 0%, transparent 70%);
+  text-align: center;
+  transition: var(--transition-theme);
+}
+.about-arch-frame::before {
+  content: '✦';
+  position: absolute;
+  top: -0.7em; left: 50%;
+  transform: translateX(-50%);
+  background: var(--about-bg);
+  color: var(--gold);
+  padding: 0 0.8rem;
+  font-size: 1rem;
+  transition: background 0.45s;
+}
+.about-arabic {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  font-weight: 900;
+  color: var(--about-arabic);
+  margin-bottom: 0.2rem;
+  transition: var(--transition-theme);
+}
+.about-arabic-sub {
+  font-family: var(--font-sub);
+  font-size: 0.82rem;
+  letter-spacing: 0.38em;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+.about-body {
+  font-family: var(--font-sub);
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  font-weight: 300;
+  line-height: 1.85;
+  color: var(--about-body-color);
+  transition: var(--transition-theme);
+}
+.about-stat {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-left: 1px solid var(--border);
+  transition: var(--transition-theme);
+}
+.about-stat:first-child { border-left: none; }
+.about-stat-num {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--about-stat-num);
+  line-height: 1;
+  transition: var(--transition-theme);
+}
+.about-stat-num sup { color: var(--gold); font-size: 1.4rem; vertical-align: super; }
+.about-stat-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+}
+
+/* Arch divider */
+.arch-divider {
+  display: flex; justify-content: center;
+  margin: 2.5rem 0; position: relative;
+}
+.arch-divider::before, .arch-divider::after {
+  content: '';
+  flex: 1; height: 1px;
+  background: linear-gradient(to right, transparent, var(--border));
+  align-self: center;
+}
+.arch-divider::after { background: linear-gradient(to left, transparent, var(--border)); }
+.arch-divider-inner {
+  width: 44px; height: 26px;
+  border: 1px solid var(--border);
+  border-radius: 22px 22px 0 0; border-bottom: none;
+  margin: 0 1rem; flex-shrink: 0;
+  position: relative;
+}
+.arch-divider-inner::after {
+  content: '◆';
+  position: absolute; bottom: -0.6em; left: 50%;
+  transform: translateX(-50%);
+  color: var(--gold); font-size: 0.48rem;
+}
+
+/* =============================================
+   CHAPTERS (resort cards)
+   ============================================= */
+#chapters { background: var(--bg-base); transition: var(--transition-theme); }
+
+.chapter-card {
+  position: relative;
+  border-radius: 5px; overflow: hidden;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  transition: transform 0.5s var(--ease-silk), box-shadow 0.5s var(--ease-silk), background 0.45s;
+  cursor: default;
+}
+.chapter-card:hover {
+  transform: translateY(-12px) scale(1.012);
+  box-shadow: 0 32px 64px var(--chapter-shadow), 0 0 0 1px rgba(212,175,55,0.2);
+}
+.chapter-img-wrap {
+  height: 260px; overflow: hidden; position: relative;
+}
+.chapter-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s var(--ease-silk);
+}
+.chapter-card:hover .chapter-img { transform: scale(1.07); }
+.chapter-img-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.55));
+}
+.chapter-body { padding: 1.75rem 1.75rem 2rem; }
+.chapter-tag {
+  font-size: 0.63rem;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+}
+.chapter-title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--chapter-title);
+  line-height: 1.2;
+  margin-bottom: 0.7rem;
+  transition: var(--transition-theme);
+}
+.chapter-desc {
+  font-family: var(--font-sub);
+  font-size: 0.98rem;
+  font-weight: 300;
+  color: var(--chapter-desc);
+  line-height: 1.75;
+  transition: var(--transition-theme);
+}
+.chapter-arrow {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  margin-top: 1.2rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  position: relative;
+}
+.chapter-arrow::after {
+  content: '';
+  position: absolute; bottom: -2px; left: 0;
+  width: 0; height: 1px;
+  background: var(--gold);
+  transition: width 0.35s var(--ease-silk);
+}
+.chapter-card:hover .chapter-arrow::after { width: 100%; }
+
+/* =============================================
+   A DAY IN REWAYA — TIMELINE
+   ============================================= */
+#day {
+  background: var(--bg-marine);
+  position: relative; overflow: hidden;
+  transition: var(--transition-theme);
+}
+[data-theme="light"] #day { background: #E2F0F8; }
+#day::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 350px;
+  background: linear-gradient(to bottom, rgba(26,107,138,0.18), transparent);
+  pointer-events: none;
+}
+
+/* Vertical timeline layout */
+.timeline-container { position: relative; padding-left: 0; }
+.timeline-container::before {
+  content: '';
+  position: absolute; left: 50%; top: 0; bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, var(--gold) 15%, var(--gold) 85%, transparent);
+  transform: translateX(-50%);
+}
+@media (max-width: 767px) {
+  .timeline-container::before { left: 28px; transform: none; }
+}
+
+.timeline-step {
+  display: grid;
+  grid-template-columns: 1fr 80px 1fr;
+  gap: 0;
+  margin-bottom: 4rem;
+  align-items: start;
+}
+.timeline-step:last-child { margin-bottom: 0; }
+.timeline-step:nth-child(even) .tl-content-left { order: 3; }
+.timeline-step:nth-child(even) .tl-visual { order: 2; }
+.timeline-step:nth-child(even) .tl-content-right { order: 1; }
+
+@media (max-width: 767px) {
+  .timeline-step {
+    grid-template-columns: 56px 1fr;
+    gap: 0 1.25rem;
+  }
+  .timeline-step .tl-content-left,
+  .timeline-step .tl-content-right { display: none; }
+  .timeline-step:nth-child(odd) .tl-content-right,
+  .timeline-step:nth-child(even) .tl-content-left { display: block; grid-column: 2; }
+  .timeline-step .tl-visual { grid-column: 1; grid-row: 1; }
+  .timeline-step:nth-child(even) .tl-content-left { order: unset; grid-column: 2; grid-row: 1; }
+  .timeline-step:nth-child(even) .tl-visual { order: unset; grid-column: 1; grid-row: 1; }
+  .timeline-step:nth-child(even) .tl-content-right { order: unset; display: none; }
+}
+
+.tl-visual {
+  display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+  position: relative; z-index: 2;
+}
+.tl-node {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.8rem;
+  background: var(--bg-marine);
+  box-shadow: 0 0 0 6px rgba(212,175,55,0.12), 0 8px 32px rgba(0,0,0,0.3);
+  transition: background 0.45s;
+}
+[data-theme="light"] .tl-node { background: #E2F0F8; }
+.tl-time {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  white-space: nowrap;
+  background: var(--bg-marine);
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  transition: background 0.45s;
+}
+[data-theme="light"] .tl-time { background: #E2F0F8; }
+
+.tl-content-left, .tl-content-right {
+  padding: 1.5rem;
+}
+.tl-content-left { text-align: right; }
+.tl-content-right { text-align: left; }
+
+.tl-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+  margin-bottom: 1.25rem;
+  transition: transform 0.5s var(--ease-silk);
+}
+.tl-image:hover { transform: scale(1.03); }
+.tl-chapter-tag {
+  font-size: 0.65rem; letter-spacing: 0.35em; text-transform: uppercase;
+  color: var(--gold); font-weight: 600; display: block; margin-bottom: 0.4rem;
+}
+.tl-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+[data-theme="light"] .tl-title { color: #0B3D54; }
+.tl-desc {
+  font-family: var(--font-sub);
+  font-size: 1rem;
+  font-weight: 300;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.8;
+}
+[data-theme="light"] .tl-desc { color: #3A4A5A; }
+.activity-list { list-style: none; margin-top: 1rem; }
+.activity-list li {
+  display: flex; align-items: flex-start; gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  font-family: var(--font-sub);
+  font-size: 0.98rem;
+  color: rgba(255,255,255,0.7);
+  font-weight: 300;
+  line-height: 1.6;
+}
+[data-theme="light"] .activity-list li { color: #3A4A5A; border-bottom-color: rgba(11,61,84,0.08); }
+.activity-list li:last-child { border-bottom: none; }
+.activity-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--gold); flex-shrink: 0; margin-top: 0.5em;
+  box-shadow: 0 0 0 3px rgba(212,175,55,0.2);
+}
+
+/* For right-aligned text list, flip the dot position */
+.tl-content-left .activity-list li { flex-direction: row-reverse; text-align: right; }
+
+/* =============================================
+   GALLERY
+   ============================================= */
+#gallery { background: var(--gallery-bg); transition: var(--transition-theme); }
+
+.masonry-grid { columns: 3; column-gap: 1rem; }
+@media (max-width: 992px) { .masonry-grid { columns: 2; } }
+@media (max-width: 576px) { .masonry-grid { columns: 1; } }
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1rem;
+  border-radius: 4px; overflow: hidden;
+  position: relative; cursor: default;
+}
+.masonry-img {
+  width: 100%; display: block;
+  transition: transform 0.6s var(--ease-silk);
+}
+.masonry-item:hover .masonry-img { transform: scale(1.05); }
+.masonry-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(9,36,49,0.88) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity 0.4s var(--ease-silk);
+  display: flex; align-items: flex-end; padding: 1.4rem;
+}
+.masonry-item:hover .masonry-overlay { opacity: 1; }
+.masonry-caption {
+  font-family: var(--font-sub);
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.9);
+  font-weight: 300;
+  letter-spacing: 0.05em;
+}
+
+/* =============================================
+   TESTIMONIALS
+   ============================================= */
+#testimonials { background: var(--testi-bg); transition: var(--transition-theme); }
+
+.testi-track-wrap { overflow: hidden; position: relative; }
+.testi-track {
+  display: flex;
+  transition: transform 0.6s var(--ease-silk);
+}
+.testi-card {
+  flex: 0 0 100%;
+  padding: 2.5rem;
+  text-align: center;
+}
+@media (min-width: 768px) { .testi-card { flex: 0 0 50%; } }
+@media (min-width: 1200px) { .testi-card { flex: 0 0 33.333%; } }
+
+.testi-stars { color: var(--gold); font-size: 0.88rem; letter-spacing: 0.15em; margin-bottom: 1rem; }
+.testi-quote {
+  font-family: var(--font-sub);
+  font-size: 1.02rem;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--testi-quote);
+  line-height: 1.82;
+  margin-bottom: 1.5rem;
+  transition: var(--transition-theme);
+}
+.testi-author {
+  font-size: 0.73rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--testi-author);
+  font-weight: 600;
+  transition: var(--transition-theme);
+}
+.testi-origin { font-size: 0.68rem; color: var(--text-muted); margin-top: 0.2rem; }
+.testi-badge {
+  display: inline-block;
+  padding: 0.28rem 0.75rem;
+  background: var(--gold-pale);
+  color: var(--gold);
+  font-size: 0.72rem;
+  font-weight: 700;
+  border-radius: 2px;
+  margin-top: 0.7rem;
+  border: 1px solid var(--border);
+}
+.testi-nav {
+  display: flex; gap: 0.75rem; justify-content: center; margin-top: 2.25rem;
+}
+.testi-btn {
+  width: 42px; height: 42px; border-radius: 50%;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-primary);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.testi-btn:hover { background: var(--gold); color: #0B3D54; border-color: var(--gold); }
+.testi-dots { display: flex; gap: 0.5rem; align-items: center; }
+.testi-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--border);
+  cursor: pointer; transition: all 0.3s;
+}
+.testi-dot.active { background: var(--gold); width: 22px; border-radius: 4px; }
+
+/* =============================================
+   BOOKING SECTION
+   ============================================= */
+#booking {
+  background: linear-gradient(135deg, #092431 0%, #06161F 100%);
+  padding: 5.5rem 0;
+  position: relative; overflow: hidden;
+}
+[data-theme="light"] #booking { background: linear-gradient(135deg, #0B3D54 0%, #072030 100%); }
+#booking::before {
+  content: '';
+  position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
+  width: 600px; height: 600px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(212,175,55,0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+.booking-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700; color: #fff; text-align: center; margin-bottom: 0.7rem;
+}
+.booking-sub {
+  font-family: var(--font-sub);
+  font-size: 1.15rem; color: rgba(255,255,255,0.5);
+  text-align: center; margin-bottom: 2.5rem;
+}
+.booking-form-row {
+  display: flex; flex-wrap: wrap; gap: 0.75rem;
+  align-items: flex-end;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(212,175,55,0.18);
+  border-radius: 5px;
+  padding: 1.5rem;
+}
+.booking-field { flex: 1; min-width: 150px; }
+.booking-label {
+  display: block; font-size: 0.63rem; letter-spacing: 0.28em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 0.38rem;
+}
+.booking-input {
+  width: 100%; padding: 0.7rem 1rem;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 3px; color: #fff;
+  font-family: var(--font-body); font-size: 0.88rem;
+  transition: border-color 0.3s; outline: none;
+}
+.booking-input:focus { border-color: var(--gold); }
+.booking-input option { background: #092431; }
+
+/* =============================================
+   FOOTER
+   ============================================= */
+#footer {
+  background: var(--bg-footer);
+  padding: 4rem 0 2rem;
+  transition: var(--transition-theme);
+}
+.footer-logo {
+  font-family: var(--font-display);
+  font-size: 1.9rem; font-weight: 900; color: #fff; margin-bottom: 0.4rem;
+}
+.footer-logo span { color: var(--gold); }
+.footer-tagline {
+  font-family: var(--font-sub);
+  font-size: 0.88rem; color: rgba(255,255,255,0.32); letter-spacing: 0.1em; font-style: italic;
+}
+.footer-heading {
+  font-size: 0.68rem; letter-spacing: 0.32em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 1.2rem; font-weight: 600;
+}
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 0.6rem; }
+.footer-links a {
+  font-size: 0.86rem; color: rgba(255,255,255,0.4);
+  transition: color 0.3s; letter-spacing: 0.02em;
+}
+.footer-links a:hover { color: var(--gold); }
+.footer-social { display: flex; gap: 0.75rem; margin-top: 1.2rem; }
+.social-node {
+  width: 38px; height: 38px; border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.4); font-size: 0.82rem; cursor: pointer;
+  transition: all 0.3s;
+}
+.social-node:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-3px); }
+.footer-bottom {
+  margin-top: 3rem; padding-top: 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  display: flex; flex-wrap: wrap; gap: 1rem;
+  align-items: center; justify-content: space-between;
+}
+.footer-copy { font-size: 0.72rem; color: rgba(255,255,255,0.22); letter-spacing: 0.05em; }
+.footer-copy em { color: var(--gold); font-style: normal; }
+
+/* BTN GOLD GENERIC */
+.btn-gold-generic {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.9rem 2.1rem;
+  background: var(--gold); color: #0B3D54;
+  font-family: var(--font-body); font-size: 0.78rem; font-weight: 700;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  border: none; border-radius: 3px; position: relative; overflow: hidden;
+  cursor: pointer; transition: color 0.3s, box-shadow 0.3s, transform 0.2s;
+}
+.btn-gold-generic::before {
+  content: ''; position: absolute; inset: 0;
+  background: #0B3D54; transform: translateX(-101%);
+  transition: transform 0.45s var(--ease-silk); z-index: 0;
+}
+.btn-gold-generic:hover { color: var(--gold); box-shadow: 0 8px 36px rgba(212,175,55,0.35); transform: translateY(-1px); }
+.btn-gold-generic:hover::before { transform: translateX(0); }
+.btn-gold-generic span { position: relative; z-index: 1; }
+
+.btn-outline-white {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.9rem 2.1rem; background: transparent; color: rgba(255,255,255,0.85);
+  font-family: var(--font-body); font-size: 0.78rem; font-weight: 500;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  border: 1px solid rgba(255,255,255,0.35); border-radius: 3px;
+  cursor: pointer; transition: border-color 0.3s, color 0.3s;
+}
+.btn-outline-white:hover { border-color: var(--gold); color: var(--gold); }
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 576px) {
+  .hero-widget { padding: 1.25rem 1.25rem; }
+  .section-pad { padding: 5rem 0; }
+  .timeline-container::before { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== PRELOADER ===== -->
+<div id="preloader">
+  <div class="preloader-arch"></div>
+  <p class="preloader-text">Composing Your Story&hellip;</p>
+  <div class="preloader-bar"></div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <div class="container-fluid px-3 px-md-4">
+    <div class="d-flex align-items-center justify-content-between gap-3">
+      <a href="#hero" class="nav-brand">Rewaya<span>✦</span></a>
+
+      <button class="nav-toggler" id="navToggler" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <div class="nav-links-wrap" id="navLinksWrap">
+        <ul class="nav-links">
+          <li><a href="#about">The Story</a></li>
+          <li><a href="#chapters">Chapters</a></li>
+          <li><a href="#day">A Day Here</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Voices</a></li>
+          <li><a href="#booking" class="nav-cta">Begin Your Story</a></li>
+        </ul>
+      </div>
+
+      <div class="d-flex align-items-center gap-2 nav-right">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Switch theme">
+          <i class="fas fa-sun theme-icon" id="themeIconSun"></i>
+          <div class="toggle-track"><div class="toggle-thumb"></div></div>
+          <i class="fas fa-moon theme-icon" id="themeIconMoon"></i>
+        </button>
+
+        <!-- Download -->
+        <button class="btn-download" id="btnDownload" aria-label="Download project">
+          <i class="fas fa-download"></i>
+          <span>Download Project</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-img-bg"></div>
+  <div class="hero-overlay"></div>
+  <canvas id="hero-canvas"></canvas>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">Hurghada, Egypt &nbsp;◆&nbsp; Red Sea Riviera</p>
+    <h1 class="hero-title">
+      Rewaya
+      <em>Majestic Resort</em>
+    </h1>
+    <div class="ornament" style="margin-bottom:1.25rem;opacity:0;animation:fadeIn 1s ease 2s forwards;">
+      <span>Bespoke Vacation Planner &amp; Luxury Resort Showroom</span>
+    </div>
+    <p class="hero-subtitle">
+      Every arrival is a first page. Every sunset, a turning point.<br>
+      Initialize your story on the shores of the Red Sea.
+    </p>
+
+    <!-- ITINERARY / BOOKING WIDGET -->
+    <div class="hero-widget">
+      <div class="ornament mb-3" style="font-size:0.62rem;letter-spacing:0.32em;color:rgba(212,175,55,0.7);">
+        <span>Plan Your Story</span>
+      </div>
+      <div class="row g-2 align-items-end">
+        <div class="col-6 col-md-3">
+          <label class="widget-label" for="wCheckin"><i class="fas fa-calendar-check me-1"></i>Check-In</label>
+          <input type="date" id="wCheckin" class="widget-input">
+        </div>
+        <div class="col-6 col-md-3">
+          <label class="widget-label" for="wCheckout"><i class="fas fa-calendar-times me-1"></i>Check-Out</label>
+          <input type="date" id="wCheckout" class="widget-input">
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="widget-label" for="wGuests"><i class="fas fa-user-friends me-1"></i>Guests</label>
+          <select id="wGuests" class="widget-input">
+            <option>1 Guest</option>
+            <option selected>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5+ Guests</option>
+          </select>
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="widget-label" for="wRoom"><i class="fas fa-bed me-1"></i>Room Type</label>
+          <select id="wRoom" class="widget-input">
+            <option>Deluxe Sea View</option>
+            <option>Royal Suite</option>
+            <option>Beachfront Villa</option>
+            <option>Family Retreat</option>
+          </select>
+        </div>
+        <div class="col-12 col-md-2">
+          <button class="btn-story" ><a href="https://www.booking.com/hotel/eg/rewaya-majestic-resort.en-gb.html?aid=318615&label=New_English_EN_EG_26638729945-vIVli6hvCRElrB6yNkFG7gS813128968073%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwl-3500001%3Alp9237523%3Ali%3Adec%3Adm%3Aag26638729945%3Acmp393949945&sid=eee5105a183d969792d885d83cfd8a07&dest_id=-290029&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=2&hpos=2&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1781684198&srpvid=0cab36c6a9b007bd&type=total&ucfs=1&">
+            <span><i class="fas fa-feather-alt me-2"></i>Initialize My Story</span></a>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span class="scroll-label">Scroll to Begin</span>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5 reveal">
+        <span class="section-eyebrow">The Meaning</span>
+        <div class="about-arch-frame mt-4">
+          <p class="about-arabic">Rewaya</p>
+          <p class="about-arabic-sub">/rɪˈwɑːjə/ — Arabic · Noun</p>
+          <p class="mt-3" style="font-family:var(--font-sub);font-size:1rem;color:var(--text-muted);font-style:italic;">
+            "A story. A narrative. An epic told across time."
+          </p>
+        </div>
+        <div class="row mt-4 g-0">
+          <div class="col-4 about-stat">
+            <div class="about-stat-num">7<sup>km</sup></div>
+            <div class="about-stat-label">Private Beach</div>
+          </div>
+          <div class="col-4 about-stat">
+            <div class="about-stat-num">340<sup>+</sup></div>
+            <div class="about-stat-label">Suites &amp; Villas</div>
+          </div>
+          <div class="col-4 about-stat">
+            <div class="about-stat-num">18<sup>+</sup></div>
+            <div class="about-stat-label">Years Excellence</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7 reveal reveal-delay-2">
+        <span class="section-eyebrow">Our Philosophy</span>
+        <h2 class="section-title">Every Guest Writes<br>Their Own Epic</h2>
+        <div class="divider-gold"></div>
+        <p class="about-body mb-4">
+          A <em>rewaya</em> is not merely a holiday — it is a narrative arc. A journey through comfort, beauty, and wonder that leaves an indelible mark on those who live it.
+        </p>
+        <p class="about-body mb-4">
+          Nestled along the crystalline shores of the Egyptian Red Sea, Rewaya Majestic Resort was conceived as a living anthology. Every corridor, every suite, every candlelit terrace is a scene waiting to be inhabited. Our philosophy is one of <strong>bespoke hospitality</strong> — where no two stays are identical.
+        </p>
+        <p class="about-body">
+          From the grand Moorish arches that frame sunrises over the reef, to the whispered attentiveness of our butlers, we have crafted an environment that transcends luxury — and enters the realm of legend.
+        </p>
+        <div class="arch-divider mt-4"><div class="arch-divider-inner"></div></div>
+        <p style="font-family:var(--font-sub);font-size:1.08rem;color:var(--gold);font-style:italic;letter-spacing:0.04em;">
+          "The finest room is not the one you sleep in — it is the one you carry in your memory forever."
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTERS ===== -->
+<section id="chapters" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="section-eyebrow">The Resort</span>
+      <h2 class="section-title">The Four Chapters</h2>
+      <div class="divider-gold centered"></div>
+      <p style="font-family:var(--font-sub);font-size:1.08rem;color:var(--text-muted);max-width:520px;margin:0 auto;">
+        Each corner of Rewaya tells a different tale. Choose your chapter.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Royal Chambers -->
+      <div class="col-md-6 col-xl-3 reveal reveal-delay-1">
+        <div class="chapter-card h-100">
+          <div class="chapter-img-wrap">
+            <img class="chapter-img" src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80" alt="The Royal Chambers — premium luxury suite" loading="lazy">
+            <div class="chapter-img-overlay"></div>
+          </div>
+          <div class="chapter-body">
+            <p class="chapter-tag">Chapter I</p>
+            <h3 class="chapter-title">The Royal Chambers</h3>
+            <p class="chapter-desc">Super-luxurious suites and sea-view villas where every morning is framed by the Red Sea horizon. Italian marble, bespoke furnishings, and butler service on call.</p>
+            <span class="chapter-arrow">Discover the Suites <i class="fas fa-arrow-right ms-1 fa-xs"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Culinary Oasis -->
+      <div class="col-md-6 col-xl-3 reveal reveal-delay-2">
+        <div class="chapter-card h-100">
+          <div class="chapter-img-wrap">
+            <img class="chapter-img" src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80" alt="The Culinary Oasis — fine dining" loading="lazy">
+            <div class="chapter-img-overlay"></div>
+          </div>
+          <div class="chapter-body">
+            <p class="chapter-tag">Chapter II</p>
+            <h3 class="chapter-title">The Culinary Oasis</h3>
+            <p class="chapter-desc">Seven signature restaurants presided over by world-class chefs. From Nile-fresh seafood to Levantine mezze, every meal is an act of storytelling.</p>
+            <span class="chapter-arrow">Taste the Menu <i class="fas fa-arrow-right ms-1 fa-xs"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Azure Pools -->
+      <div class="col-md-6 col-xl-3 reveal reveal-delay-3">
+        <div class="chapter-card h-100">
+          <div class="chapter-img-wrap">
+            <img class="chapter-img" src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=800&q=80" alt="Azure Pools and Private Shore" loading="lazy">
+            <div class="chapter-img-overlay"></div>
+          </div>
+          <div class="chapter-body">
+            <p class="chapter-tag">Chapter III</p>
+            <h3 class="chapter-title">Azure Pools &amp; Private Shore</h3>
+            <p class="chapter-desc">Four lagoon pools cascade toward a pristine private beach. Dive into the coral reef or recline on ivory sands — the Red Sea is your personal canvas.</p>
+            <span class="chapter-arrow">Explore the Waters <i class="fas fa-arrow-right ms-1 fa-xs"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Young Explorers -->
+      <div class="col-md-6 col-xl-3 reveal reveal-delay-4">
+        <div class="chapter-card h-100">
+          <div class="chapter-img-wrap">
+            <img class="chapter-img" src="https://images.unsplash.com/photo-1566454825481-4e48f80aa4d7?w=800&q=80" alt="Young Explorers Club — kids zone" loading="lazy">
+            <div class="chapter-img-overlay"></div>
+          </div>
+          <div class="chapter-body">
+            <p class="chapter-tag">Chapter IV</p>
+            <h3 class="chapter-title">The Young Explorers Club</h3>
+            <p class="chapter-desc">A vibrant, imagination-first world for the youngest storytellers. Creative workshops, mini aquapark, and supervised adventure zones await.</p>
+            <span class="chapter-arrow">Let Them Explore <i class="fas fa-arrow-right ms-1 fa-xs"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== A DAY IN REWAYA — VERTICAL TIMELINE ===== -->
+<section id="day" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="section-eyebrow" style="color:var(--gold-light)">The Experience</span>
+      <h2 class="section-title light">A Day in Rewaya</h2>
+      <div class="divider-gold centered"></div>
+      <p style="font-family:var(--font-sub);font-size:1.08rem;color:rgba(255,255,255,0.5);max-width:520px;margin:0 auto;">
+        From the first blush of dawn to the last star overhead — a perfect day awaits.
+      </p>
+    </div>
+
+    <div class="timeline-container">
+
+      <!-- MORNING -->
+      <div class="timeline-step reveal">
+        <!-- Left: text -->
+        <div class="tl-content-left">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Sunrise yoga on the jetty" class="tl-image" loading="lazy">
+          <span class="tl-chapter-tag">06:00 — 11:00</span>
+          <h3 class="tl-title">Morning Rituals</h3>
+          <p class="tl-desc">The Red Sea greets you in amber silence. Begin with guided sunrise yoga on our private jetty — the horizon, your only wall.</p>
+          <ul class="activity-list">
+            <li><div class="activity-dot"></div>Sunrise yoga on the private beachfront jetty as the Red Sea turns amber</li>
+            <li><div class="activity-dot"></div>Premium open buffet breakfast — 80+ dishes, live egg stations &amp; artisan pastries</li>
+            <li><div class="activity-dot"></div>Guided coral reef snorkeling for early risers — the reef at dawn is magical</li>
+          </ul>
+        </div>
+        <!-- Centre: node -->
+        <div class="tl-visual">
+          <div class="tl-node">🌅</div>
+          <span class="tl-time">Morning</span>
+        </div>
+        <!-- Right: empty for alt layout -->
+        <div class="tl-content-right"></div>
+      </div>
+
+      <!-- AFTERNOON -->
+      <div class="timeline-step reveal reveal-delay-1">
+        <!-- Left: empty -->
+        <div class="tl-content-left"></div>
+        <!-- Centre: node -->
+        <div class="tl-visual">
+          <div class="tl-node">🤿</div>
+          <span class="tl-time">Afternoon</span>
+        </div>
+        <!-- Right: text -->
+        <div class="tl-content-right">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=80" alt="Coral reef diving in Hurghada" class="tl-image" loading="lazy">
+          <span class="tl-chapter-tag">12:00 — 18:00</span>
+          <h3 class="tl-title">Afternoon Immersion</h3>
+          <p class="tl-desc">Hurghada's coral gardens await beneath the crystal surface. Dive in — or simply drift in a private beach cabana with a cold tropical drink in hand.</p>
+          <ul class="activity-list">
+            <li><div class="activity-dot"></div>Coral reef diving &amp; snorkeling with PADI-certified instructors</li>
+            <li><div class="activity-dot"></div>Lounging in private beach cabanas on pristine ivory shoreline</li>
+            <li><div class="activity-dot"></div>Poolside dining at The Azure Terrace — signature mezze &amp; tropical cocktails</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- EVENING -->
+      <div class="timeline-step reveal reveal-delay-2">
+        <!-- Left: text -->
+        <div class="tl-content-left">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Candlelit outdoor seafood dining" class="tl-image" loading="lazy">
+          <span class="tl-chapter-tag">19:00 — Late</span>
+          <h3 class="tl-title">Evening Enchantment</h3>
+          <p class="tl-desc">Under a canopy of stars, the story reaches its most beautiful chapter. Candlelit tables, the scent of the sea, and the gentle strings of oriental fusion music.</p>
+          <ul class="activity-list">
+            <li><div class="activity-dot"></div>Candlelit outdoor seafood dining under the open sky at Al Nagma</li>
+            <li><div class="activity-dot"></div>Live oriental-fusion string music — oud, tabla &amp; jazz in an open amphitheatre</li>
+            <li><div class="activity-dot"></div>Bedouin storytelling bonfire on the private beach with freshly brewed sage tea</li>
+          </ul>
+        </div>
+        <!-- Centre: node -->
+        <div class="tl-visual">
+          <div class="tl-node">🌙</div>
+          <span class="tl-time">Evening</span>
+        </div>
+        <!-- Right: empty -->
+        <div class="tl-content-right"></div>
+      </div>
+
+    </div><!-- /timeline-container -->
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="section-eyebrow">Visual Stories</span>
+      <h2 class="section-title">Frames of Rewaya</h2>
+      <div class="divider-gold centered"></div>
+    </div>
+    <div class="masonry-grid">
+
+      <div class="masonry-item reveal">
+        <img class="masonry-img" src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=75" alt="Luxury pool at Rewaya" loading="lazy" style="height:280px;object-fit:cover;width:100%;">
+        <div class="masonry-overlay"><span class="masonry-caption">Infinity pool at first light</span></div>
+      </div>
+
+      <div class="masonry-item reveal reveal-delay-1">
+        <img class="masonry-img" src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=600&q=75" alt="Gourmet breakfast" loading="lazy" style="height:200px;object-fit:cover;width:100%;">
+        <div class="masonry-overlay"><span class="masonry-caption">Dawn breakfast on the sea terrace</span></div>
+      </div>
+
+      <div class="masonry-item reveal reveal-delay-2">
+        <img class="masonry-img" src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&q=75" alt="Coral reef" loading="lazy" style="height:340px;object-fit:cover;width:100%;">
+        <div class="masonry-overlay"><span class="masonry-caption">Vibrant coral reef at 12 metres depth</span></div>
+      </div>
+
+      <div class="masonry-item reveal">
+        <img class="masonry-img" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=75" alt="Fine dining outdoor" loading="lazy" style="height:220px;object-fit:cover;width:100%;">
+        <div class="masonry-overlay"><span class="masonry-caption">Al Nagma candlelit starlit terrace</span></div>
+      </div>
+
+      <div class="masonry-item reveal reveal-delay-1">
+        <img class="masonry-img" src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=75" alt="Beachfront at night" loading="lazy" style="height:295px;object-fit:cover;width:100%;">
+        <div class="masonry-overlay"><span class="masonry-caption">Oriental-fusion music under the stars</span></div>
+      </div>
+
+      <div class="masonry-item reveal reveal-delay-2">
+        <img class="masonry-img" src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=75" alt="Spa luxury" loading="lazy" style="height:180px;object-fit:cover;width:100%;">
+        <div class="masonry-overlay"><span class="masonry-caption">Infinity Wellness Spa — hammam suite</span></div>
+      </div>
+
+      <div class="masonry-item reveal">
+        <img class="masonry-img" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=75" alt="Turquoise Red Sea" loading="lazy" style="height:260px;object-fit:cover;width:100%;">
+        <div class="masonry-overlay"><span class="masonry-caption">Seven kilometres of pristine private shoreline</span></div>
+      </div>
+
+      <div class="masonry-item reveal reveal-delay-1">
+        <img class="masonry-img" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=75" alt="Sunrise" loading="lazy" style="height:235px;object-fit:cover;width:100%;">
+        <div class="masonry-overlay"><span class="masonry-caption">Sunrise over the Red Sea — daily renewal</span></div>
+      </div>
+
+      <div class="masonry-item reveal reveal-delay-2">
+        <img class="masonry-img" src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=600&q=75" alt="Luxury hotel exterior" loading="lazy" style="height:200px;object-fit:cover;width:100%;">
+        <div class="masonry-overlay"><span class="masonry-caption">The grand Rewaya façade — Hurghada</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="section-eyebrow">Guest Chronicles</span>
+      <h2 class="section-title">Voices from the Story</h2>
+      <div class="divider-gold centered"></div>
+      <div class="d-flex justify-content-center align-items-center gap-3 mt-3">
+        <div style="background:var(--gold-pale);color:var(--gold);border:1px solid var(--border);padding:0.45rem 1.1rem;border-radius:3px;font-family:var(--font-display);font-size:2rem;font-weight:700;line-height:1;transition:var(--transition-theme);">8.5</div>
+        <div>
+          <p style="font-weight:600;color:var(--gold);font-size:0.88rem;margin-bottom:0.1rem;letter-spacing:0.08em;">EXCELLENT</p>
+          <p style="font-size:0.72rem;color:var(--text-muted);">Based on 4,200+ verified guest reviews</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-track-wrap reveal">
+      <div class="testi-track" id="testiTrack">
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"From the moment we stepped through those breathtaking arches, we knew this was no ordinary resort. The staff remembered our names and coffee preferences by the second morning. Truly extraordinary."</p>
+          <p class="testi-author">— Nour &amp; Khalid Al-Rashidi</p>
+          <p class="testi-origin">Dubai, UAE</p>
+          <span class="testi-badge">10 / 10 · Exceptional</span>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"The coral reef diving was the highlight of our Egyptian honeymoon. At sunset, our butler had champagne and rose petals arranged on the balcony. Pure poetry."</p>
+          <p class="testi-author">— Isabella &amp; Marco Ferretti</p>
+          <p class="testi-origin">Rome, Italy</p>
+          <span class="testi-badge">9.8 / 10 · Outstanding</span>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"Our children still talk about the Young Explorers Club. As parents, we had the rare gift of genuine relaxation. Rewaya understands the whole family, not just the adults."</p>
+          <p class="testi-author">— The Chen-Williams Family</p>
+          <p class="testi-origin">Singapore</p>
+          <span class="testi-badge">10 / 10 · Exceptional</span>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"Al Nagma restaurant under the stars is the finest dining experience I've had outside of Paris. The seafood platter arrived with a live oud serenade. I nearly wept."</p>
+          <p class="testi-author">— Adrien Beaumont</p>
+          <p class="testi-origin">Lyon, France</p>
+          <span class="testi-badge">9.6 / 10 · Magnificent</span>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"Seven days felt like seven chapters of the most beautiful book I've ever read. Hurghada will never look the same to me without thinking of Rewaya."</p>
+          <p class="testi-author">— Laila Hassan</p>
+          <p class="testi-origin">Cairo, Egypt</p>
+          <span class="testi-badge">10 / 10 · Legendary</span>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"The Infinity Wellness Spa alone is worth the flight from London. Deep hammam rituals, seaweed wraps, and the sound of waves as your soundtrack. Absolute restoration."</p>
+          <p class="testi-author">— Amelia &amp; James Thornton</p>
+          <p class="testi-origin">London, UK</p>
+          <span class="testi-badge">9.9 / 10 · Extraordinary</span>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="testi-nav">
+      <button class="testi-btn" id="testiPrev" aria-label="Previous review"><i class="fas fa-chevron-left fa-xs"></i></button>
+      <div class="testi-dots" id="testiDots"></div>
+      <button class="testi-btn" id="testiNext" aria-label="Next review"><i class="fas fa-chevron-right fa-xs"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKING ===== -->
+<section id="booking">
+  <div class="container">
+    <p class="booking-title reveal">Reserve Your Chapter</p>
+    <p class="booking-sub reveal">Every story begins with a single reservation.</p>
+    <div class="booking-form-row reveal">
+      <div class="booking-field">
+        <label class="booking-label" for="checkin"><i class="fas fa-calendar-check me-1"></i>Check-In</label>
+        <input type="date" id="checkin" class="booking-input">
+      </div>
+      <div class="booking-field">
+        <label class="booking-label" for="checkout"><i class="fas fa-calendar-times me-1"></i>Check-Out</label>
+        <input type="date" id="checkout" class="booking-input">
+      </div>
+      <div class="booking-field">
+        <label class="booking-label" for="guests"><i class="fas fa-user-friends me-1"></i>Guests</label>
+        <select id="guests" class="booking-input">
+          <option>1 Guest</option>
+          <option selected>2 Guests</option>
+          <option>3 Guests</option>
+          <option>4 Guests</option>
+          <option>5+ Guests</option>
+        </select>
+      </div>
+      <div class="booking-field">
+        <label class="booking-label" for="roomtype"><i class="fas fa-bed me-1"></i>Room Type</label>
+        <select id="roomtype" class="booking-input">
+          <option>Deluxe Sea View</option>
+          <option>Royal Suite</option>
+          <option>Beachfront Villa</option>
+          <option>Family Retreat</option>
+        </select>
+      </div>
+      <div style="flex:1;min-width:160px;">
+        <button class="btn-gold-generic" style="width:100%;justify-content:center;" ><a href="https://www.booking.com/hotel/eg/rewaya-majestic-resort.en-gb.html?aid=318615&label=New_English_EN_EG_26638729945-vIVli6hvCRElrB6yNkFG7gS813128968073%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwl-3500001%3Alp9237523%3Ali%3Adec%3Adm%3Aag26638729945%3Acmp393949945&sid=eee5105a183d969792d885d83cfd8a07&dest_id=-290029&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=2&hpos=2&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1781684198&srpvid=0cab36c6a9b007bd&type=total&ucfs=1&">
+          <span><i class="fas fa-feather-alt me-2"></i>Begin My Story</span></a>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 mb-3">
+        <div class="footer-logo">Rewaya<span>✦</span></div>
+        <p class="footer-tagline">Where Every Stay Becomes a Story</p>
+        <p class="mt-3" style="font-size:0.82rem;color:rgba(255,255,255,0.35);line-height:1.7;">
+          KM12 Ahiaa Road, Hurghada, Red Sea, Egypt 1974051<br>
+          <a href="mailto:story@rewayaresort.com" style="color:var(--gold);transition:opacity 0.3s;">story@rewayaresort.com</a>
+        </p>
+        <div class="footer-social">
+          <a class="social-node" href="https://www.instagram.com/rewaya.majestic?igsh=Y2N3Yno2YndqdzIw" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a class="social-node" href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a class="social-node" href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a class="social-node" href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <p class="footer-heading">Chapters</p>
+        <ul class="footer-links">
+          <li><a href="#chapters">The Royal Chambers</a></li>
+          <li><a href="#chapters">Culinary Oasis</a></li>
+          <li><a href="#chapters">Azure Pools &amp; Beach</a></li>
+          <li><a href="#chapters">Young Explorers</a></li>
+          <li><a href="#day">A Day in Rewaya</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <p class="footer-heading">Experiences</p>
+        <ul class="footer-links">
+          <li><a href="#">Coral Reef Diving</a></li>
+          <li><a href="#">Infinity Spa</a></li>
+          <li><a href="#">Private Dhow Sailing</a></li>
+          <li><a href="#">Desert Excursions</a></li>
+          <li><a href="#">Wedding &amp; Events</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <p class="footer-heading">Information</p>
+        <ul class="footer-links">
+          <li><a href="#">Getting Here</a></li>
+          <li><a href="#">Airport Transfers</a></li>
+          <li><a href="#">Press &amp; Media</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-2">
+        <p class="footer-heading">Contact</p>
+        <ul class="footer-links">
+          <li><a href="tel:+20651234567">+20 65 123 4567</a></li>
+          <li><a href="#">WhatsApp Concierge</a></li>
+          <li><a href="#">Live Chat</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Group Bookings</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2024 <em>Rewaya Majestic Resort</em>. All rights reserved. Hurghada, Red Sea, Egypt.</p>
+      <p class="footer-copy" style="font-style:italic;">رواية — Every Stay, A Story</p>
+    </div>
+  </div>
+</footer>
+
+<!-- =============================================
+     JAVASCRIPT
+     ============================================= -->
+<script>
+/* =============================================
+   PRELOADER
+   ============================================= */
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    document.getElementById('preloader').classList.add('hidden');
+  }, 1800);
+});
+
+/* =============================================
+   THEME TOGGLE
+   ============================================= */
+const html = document.documentElement;
+const themeToggle = document.getElementById('themeToggle');
+
+// Persist theme
+const savedTheme = localStorage.getItem('rewaya-theme') || 'dark';
+html.setAttribute('data-theme', savedTheme);
+
+themeToggle.addEventListener('click', () => {
+  const current = html.getAttribute('data-theme');
+  const next = current === 'dark' ? 'light' : 'dark';
+  html.setAttribute('data-theme', next);
+  localStorage.setItem('rewaya-theme', next);
+});
+
+/* =============================================
+   DOWNLOAD BUTTON
+   ============================================= */
+document.getElementById('btnDownload').addEventListener('click', () => {
+  const blob = new Blob([document.documentElement.outerHTML], { type: 'text/html' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'rewaya-majestic-resort-final.html';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+});
+
+/* =============================================
+   HERO PARTICLE CANVAS
+   ============================================= */
+(function() {
+  const canvas = document.getElementById('hero-canvas');
+  const ctx = canvas.getContext('2d');
+  let W, H, particles = [];
+
+  function resize() {
+    W = canvas.width  = canvas.offsetWidth;
+    H = canvas.height = canvas.offsetHeight;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  class Particle {
+    constructor() { this.reset(true); }
+    reset(initial) {
+      this.x = Math.random() * W;
+      this.y = initial ? Math.random() * H : H + 5;
+      this.r = Math.random() * 1.4 + 0.3;
+      this.vx = (Math.random() - 0.5) * 0.28;
+      this.vy = -Math.random() * 0.38 - 0.08;
+      this.alpha = Math.random() * 0.55 + 0.1;
+      this.gold = Math.random() > 0.65;
+    }
+    update() {
+      this.x += this.vx; this.y += this.vy;
+      this.alpha -= 0.0007;
+      if (this.y < 0 || this.alpha <= 0) this.reset(false);
+    }
+    draw() {
+      ctx.save();
+      ctx.globalAlpha = this.alpha;
+      ctx.fillStyle = this.gold ? '#D4AF37' : '#90d0ea';
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+  }
+
+  for (let i = 0; i < 160; i++) particles.push(new Particle());
+
+  function loop() {
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach(p => { p.update(); p.draw(); });
+    requestAnimationFrame(loop);
+  }
+  loop();
+})();
+
+/* =============================================
+   NAVBAR SCROLL
+   ============================================= */
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+/* =============================================
+   MOBILE NAV TOGGLE
+   ============================================= */
+document.getElementById('navToggler').addEventListener('click', () => {
+  document.getElementById('navLinksWrap').classList.toggle('open');
+});
+
+/* =============================================
+   SCROLL REVEAL
+   ============================================= */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      revealObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+/* =============================================
+   TESTIMONIAL CAROUSEL
+   ============================================= */
+(function() {
+  const track = document.getElementById('testiTrack');
+  const cards = track.querySelectorAll('.testi-card');
+  const dotsContainer = document.getElementById('testiDots');
+  let perView = 3, current = 0;
+
+  function calcPerView() {
+    if (window.innerWidth < 768) perView = 1;
+    else if (window.innerWidth < 1200) perView = 2;
+    else perView = 3;
+  }
+  calcPerView();
+
+  function totalSlides() { return Math.ceil(cards.length / perView); }
+
+  function buildDots() {
+    dotsContainer.innerHTML = '';
+    for (let i = 0; i < totalSlides(); i++) {
+      const d = document.createElement('div');
+      d.className = 'testi-dot' + (i === current ? ' active' : '');
+      d.addEventListener('click', () => goTo(i));
+      dotsContainer.appendChild(d);
+    }
+  }
+
+  function goTo(idx) {
+    current = (idx + totalSlides()) % totalSlides();
+    const cardWidth = track.parentElement.offsetWidth / perView;
+    track.style.transform = `translateX(-${current * cardWidth * perView}px)`;
+    buildDots();
+  }
+
+  function updateLayout() {
+    calcPerView();
+    cards.forEach(c => {
+      c.style.flex = `0 0 ${100/perView}%`;
+      c.style.maxWidth = `${100/perView}%`;
+    });
+    buildDots();
+    goTo(0);
+  }
+
+  updateLayout();
+  window.addEventListener('resize', updateLayout);
+  document.getElementById('testiNext').addEventListener('click', () => goTo(current + 1));
+  document.getElementById('testiPrev').addEventListener('click', () => goTo(current - 1));
+  setInterval(() => goTo(current + 1), 5500);
+})();
+
+/* =============================================
+   DATE DEFAULTS (widget + booking)
+   ============================================= */
+(function() {
+  const today = new Date();
+  const tom   = new Date(today); tom.setDate(today.getDate() + 1);
+  const week  = new Date(today); week.setDate(today.getDate() + 7);
+  const fmt = d => d.toISOString().split('T')[0];
+
+  ['checkin', 'wCheckin'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) { el.value = fmt(tom); el.min = fmt(today); }
+  });
+  ['checkout', 'wCheckout'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) { el.value = fmt(week); el.min = fmt(tom); }
+  });
+})();
+
+/* =============================================
+   HERO WIDGET — Initialize My Story CTA
+   ============================================= */
+document.getElementById('initStory').addEventListener('click', () => {
+  const checkin  = document.getElementById('wCheckin').value;
+  const checkout = document.getElementById('wCheckout').value;
+  const guests   = document.getElementById('wGuests').value;
+  const room     = document.getElementById('wRoom').value;
+  if (!checkin || !checkout) {
+    alert('Please select your check-in and check-out dates to begin your story.');
+    return;
+  }
+  const ci = new Date(checkin), co = new Date(checkout);
+  const nights = Math.round((co - ci) / 86400000);
+  if (nights < 1) {
+    alert('Your check-out date must be after your check-in date.');
+    return;
+  }
+  alert(`✦ Your Rewaya Story is being composed ✦\n\n📅 Check-In: ${checkin}\n📅 Check-Out: ${checkout}\n🌙 Nights: ${nights}\n👥 ${guests}\n🛏️ ${room}\n\nOur concierge will contact you within 24 hours to personalize every chapter of your stay.`);
+  document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+});
+
+/* =============================================
+   SMOOTH ANCHOR SCROLLING
+   ============================================= */
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      document.getElementById('navLinksWrap').classList.remove('open');
+    }
+  });
+});
+</script>
+</body>
+</html>

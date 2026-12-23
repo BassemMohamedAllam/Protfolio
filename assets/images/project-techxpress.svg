@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="txBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E23"/>
+      <stop offset="50%" stop-color="#0D1636"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <linearGradient id="txPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="stripeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#635BFF"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="800" height="500" fill="url(#txBg)"/>
+
+  <!-- Top Browser Bar -->
+  <rect width="800" height="42" fill="#0B132B"/>
+  <circle cx="24" cy="21" r="6" fill="#EF4444" opacity="0.8"/>
+  <circle cx="44" cy="21" r="6" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="64" cy="21" r="6" fill="#10B981" opacity="0.8"/>
+  <rect x="230" y="9" width="340" height="24" rx="12" fill="#1E293B" opacity="0.7"/>
+  <text x="400" y="25" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#94A3B8">https://techxpress.store/electronics/gear</text>
+
+  <!-- App Header -->
+  <rect x="0" y="42" width="800" height="60" fill="#0E172E" stroke="#1E293B" stroke-width="1"/>
+  <!-- Logo -->
+  <g transform="translate(36, 56)">
+    <rect width="32" height="32" rx="8" fill="url(#txPurple)"/>
+    <text x="16" y="22" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="16" fill="#FFFFFF">TX</text>
+    <text x="44" y="22" font-family="sans-serif" font-weight="bold" font-size="16" fill="#FFFFFF">TechXpress</text>
+  </g>
+
+  <!-- Search Bar -->
+  <rect x="250" y="56" width="300" height="32" rx="16" fill="#1E293B" stroke="rgba(99, 102, 241, 0.4)" stroke-width="1"/>
+  <text x="270" y="76" font-family="sans-serif" font-size="11" fill="#64748B">🔍 Search mechanical keyboards, monitors, RTX...</text>
+
+  <!-- Cart & Profile -->
+  <g transform="translate(680, 56)">
+    <rect width="85" height="32" rx="16" fill="url(#txPurple)"/>
+    <text x="42" y="21" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">🛒 Cart (3)</text>
+  </g>
+
+  <!-- Hero Promo Banner Inside App -->
+  <g transform="translate(36, 120)">
+    <rect width="470" height="150" rx="16" fill="url(#cardGrad)" stroke="rgba(99, 102, 241, 0.4)" stroke-width="1"/>
+    <text x="30" y="42" font-family="sans-serif" font-size="11" font-weight="bold" fill="#818CF8">SUMMER HARDWARE DROPS</text>
+    <text x="30" y="76" font-family="sans-serif" font-size="22" font-weight="900" fill="#FFFFFF">Next-Gen Pro Setup</text>
+    <text x="30" y="98" font-family="sans-serif" font-size="12" fill="#94A3B8">Ultra-low latency peripherals engineered for performance.</text>
+    <!-- CTA Button -->
+    <rect x="30" y="112" width="125" height="28" rx="8" fill="url(#txPurple)"/>
+    <text x="92" y="130" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Explore Catalog →</text>
+  </g>
+
+  <!-- Live Stripe Checkout Widget (Side Panel) -->
+  <g transform="translate(530, 120)">
+    <rect width="234" height="350" rx="16" fill="#0B132B" stroke="rgba(99, 91, 255, 0.5)" stroke-width="1.5"/>
+    <!-- Header -->
+    <rect x="0" y="0" width="234" height="40" rx="16" fill="#131C38"/>
+    <text x="20" y="25" font-family="sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">Instant Checkout</text>
+    <rect x="150" y="10" width="70" height="20" rx="10" fill="url(#stripeGrad)"/>
+    <text x="185" y="24" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="bold" fill="#FFFFFF">STRIPE PAY</text>
+
+    <!-- Order Item 1 -->
+    <text x="20" y="65" font-family="sans-serif" font-size="11" font-weight="bold" fill="#E2E8F0">Mechanical Keeb RGB</text>
+    <text x="20" y="80" font-family="sans-serif" font-size="10" fill="#94A3B8">Gateron Yellow Pro</text>
+    <text x="190" y="75" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#38BDF8">$129.00</text>
+
+    <!-- Order Item 2 -->
+    <text x="20" y="115" font-family="sans-serif" font-size="11" font-weight="bold" fill="#E2E8F0">4K Ultrawide 144Hz</text>
+    <text x="20" y="130" font-family="sans-serif" font-size="10" fill="#94A3B8">IPS Display 34-inch</text>
+    <text x="190" y="125" text-anchor="end" font-family="sans-serif" font-size="12" font-weight="bold" fill="#38BDF8">$489.00</text>
+
+    <line x1="20" y1="150" x2="214" y2="150" stroke="rgba(255,255,255,0.1)"/>
+    
+    <!-- Total -->
+    <text x="20" y="180" font-family="sans-serif" font-size="11" fill="#94A3B8">Subtotal &amp; Taxes</text>
+    <text x="20" y="200" font-family="sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">Total: $618.00</text>
+
+    <!-- Card Form Mockup -->
+    <rect x="20" y="225" width="194" height="34" rx="8" fill="#1E293B" stroke="rgba(255,255,255,0.1)"/>
+    <text x="32" y="246" font-family="JetBrains Mono, monospace" font-size="11" fill="#A5B4FC">•••• 4242 8890</text>
+
+    <!-- Pay Button -->
+    <rect x="20" y="275" width="194" height="38" rx="10" fill="url(#stripeGrad)"/>
+    <text x="117" y="299" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">Pay Securely With Stripe</text>
+
+    <!-- Security Info -->
+    <text x="117" y="332" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#64748B">🔒 256-Bit SSL Encrypted • ASP.NET Auth</text>
+  </g>
+
+  <!-- Product Grid Item 1 -->
+  <g transform="translate(36, 290)">
+    <rect width="145" height="180" rx="12" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <!-- Image placeholder -->
+    <rect x="12" y="12" width="121" height="80" rx="8" fill="#0A0F22"/>
+    <text x="72" y="56" text-anchor="middle" font-size="28">🎧</text>
+    <text x="14" y="112" font-family="sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Studio ANC Pro</text>
+    <text x="14" y="128" font-family="sans-serif" font-size="10" fill="#94A3B8">Hi-Res Audio</text>
+    <text x="14" y="156" font-family="sans-serif" font-size="13" font-weight="bold" fill="#38BDF8">$179</text>
+    <rect x="95" y="140" width="38" height="24" rx="6" fill="#3B82F6"/>
+    <text x="114" y="156" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">+</text>
+  </g>
+
+  <!-- Product Grid Item 2 -->
+  <g transform="translate(198, 290)">
+    <rect width="145" height="180" rx="12" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <rect x="12" y="12" width="121" height="80" rx="8" fill="#0A0F22"/>
+    <text x="72" y="56" text-anchor="middle" font-size="28">🖱️</text>
+    <text x="14" y="112" font-family="sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">HyperLight 49g</text>
+    <text x="14" y="128" font-family="sans-serif" font-size="10" fill="#94A3B8">Wireless 4K Hz</text>
+    <text x="14" y="156" font-family="sans-serif" font-size="13" font-weight="bold" fill="#38BDF8">$99</text>
+    <rect x="95" y="140" width="38" height="24" rx="6" fill="#3B82F6"/>
+    <text x="114" y="156" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">+</text>
+  </g>
+
+  <!-- Product Grid Item 3 -->
+  <g transform="translate(360, 290)">
+    <rect width="145" height="180" rx="12" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <rect x="12" y="12" width="121" height="80" rx="8" fill="#0A0F22"/>
+    <text x="72" y="56" text-anchor="middle" font-size="28">⌨️</text>
+    <text x="14" y="112" font-family="sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Custom 75% Wood</text>
+    <text x="14" y="128" font-family="sans-serif" font-size="10" fill="#94A3B8">Gasket Mount</text>
+    <text x="14" y="156" font-family="sans-serif" font-size="13" font-weight="bold" fill="#38BDF8">$210</text>
+    <rect x="95" y="140" width="38" height="24" rx="6" fill="#3B82F6"/>
+    <text x="114" y="156" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">+</text>
+  </g>
+</svg>

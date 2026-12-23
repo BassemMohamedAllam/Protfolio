@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="coffeeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E0B0A"/>
+      <stop offset="50%" stop-color="#1A120F"/>
+      <stop offset="100%" stop-color="#0A0808"/>
+    </linearGradient>
+    <linearGradient id="amberGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="reactCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="coffeeCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#241B17" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#140E0C" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#coffeeBg)"/>
+
+  <!-- Top App Window Bar -->
+  <rect width="800" height="42" fill="#140E0C"/>
+  <circle cx="24" cy="21" r="6" fill="#EF4444" opacity="0.8"/>
+  <circle cx="44" cy="21" r="6" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="64" cy="21" r="6" fill="#10B981" opacity="0.8"/>
+  <rect x="250" y="9" width="300" height="24" rx="12" fill="#241B17" opacity="0.8"/>
+  <text x="400" y="25" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#A8A29E">coffeehunter.app/explore/roasteries</text>
+
+  <!-- Header Navigation -->
+  <g transform="translate(36, 60)">
+    <circle cx="16" cy="16" r="16" fill="url(#amberGlow)"/>
+    <text x="16" y="22" text-anchor="middle" font-size="16">☕</text>
+    <text x="42" y="22" font-family="sans-serif" font-weight="900" font-size="17" fill="#FDE68A">Coffee Hunter</text>
+
+    <!-- Nav items -->
+    <text x="260" y="22" font-family="sans-serif" font-size="13" font-weight="600" fill="#F59E0B">Origins Map</text>
+    <text x="370" y="22" font-family="sans-serif" font-size="13" fill="#A8A29E">Flavor Wheels</text>
+    <text x="490" y="22" font-family="sans-serif" font-size="13" fill="#A8A29E">Brew Calculators</text>
+    <text x="630" y="22" font-family="sans-serif" font-size="13" fill="#A8A29E">My Journal</text>
+  </g>
+
+  <!-- Main Hero Card inside app -->
+  <g transform="translate(36, 110)">
+    <rect width="728" height="150" rx="18" fill="url(#coffeeCard)" stroke="rgba(245, 158, 11, 0.3)" stroke-width="1.5"/>
+    <text x="36" y="45" font-family="sans-serif" font-size="11" font-weight="bold" fill="#F59E0B">SPECIALTY COFFEE ALGORITHM</text>
+    <text x="36" y="80" font-family="sans-serif" font-size="26" font-weight="900" fill="#FFFBEB">Match Your Ideal Tasting Notes</text>
+    <text x="36" y="106" font-family="sans-serif" font-size="13" fill="#D6D3D1">Interactive sensory compass powered by React hooks and fluid physics animations.</text>
+
+    <!-- Badges -->
+    <rect x="36" y="120" width="130" height="24" rx="6" fill="rgba(6, 182, 212, 0.2)" stroke="#06B6D4" stroke-width="1"/>
+    <text x="101" y="136" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#67E8F9">⚛ React 18 &amp; Framer</text>
+
+    <rect x="180" y="120" width="120" height="24" rx="6" fill="rgba(245, 158, 11, 0.2)" stroke="#F59E0B" stroke-width="1"/>
+    <text x="240" y="136" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#FDE68A">★ 4.9/5 Explorer</text>
+  </g>
+
+  <!-- 3 Specialty Coffee Cards -->
+  <!-- Card 1: Ethiopia Yirgacheffe -->
+  <g transform="translate(36, 280)">
+    <rect width="224" height="190" rx="14" fill="url(#coffeeCard)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    <!-- Image block -->
+    <rect x="14" y="14" width="196" height="85" rx="10" fill="#2E1F1A"/>
+    <circle cx="112" cy="56" r="26" fill="url(#amberGlow)" opacity="0.4"/>
+    <text x="112" y="63" text-anchor="middle" font-size="28">🌸</text>
+    <!-- Text -->
+    <text x="16" y="122" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFBEB">Ethiopia Yirgacheffe</text>
+    <text x="16" y="138" font-family="sans-serif" font-size="11" fill="#F59E0B">Jasmine • Bergamot • Peach</text>
+    <text x="16" y="162" font-family="sans-serif" font-size="10" fill="#A8A29E">Altitude: 2,100m • Light Roast</text>
+    <rect x="146" y="152" width="64" height="24" rx="6" fill="#F59E0B"/>
+    <text x="178" y="168" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1C1917">Brew V60</text>
+  </g>
+
+  <!-- Card 2: Colombia Huila Pink Bourbon -->
+  <g transform="translate(288, 280)">
+    <rect width="224" height="190" rx="14" fill="url(#coffeeCard)" stroke="rgba(245, 158, 11, 0.3)" stroke-width="1"/>
+    <rect x="14" y="14" width="196" height="85" rx="10" fill="#2E1F1A"/>
+    <circle cx="112" cy="56" r="26" fill="url(#amberGlow)" opacity="0.4"/>
+    <text x="112" y="63" text-anchor="middle" font-size="28">🍓</text>
+    <text x="16" y="122" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFBEB">Colombia Pink Bourbon</text>
+    <text x="16" y="138" font-family="sans-serif" font-size="11" fill="#F59E0B">Strawberry • Papaya • Cacao</text>
+    <text x="16" y="162" font-family="sans-serif" font-size="10" fill="#A8A29E">Anaerobic Ferment • Med Roast</text>
+    <rect x="146" y="152" width="64" height="24" rx="6" fill="#F59E0B"/>
+    <text x="178" y="168" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1C1917">Aeropress</text>
+  </g>
+
+  <!-- Card 3: Kenya Nyeri AA -->
+  <g transform="translate(540, 280)">
+    <rect width="224" height="190" rx="14" fill="url(#coffeeCard)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    <rect x="14" y="14" width="196" height="85" rx="10" fill="#2E1F1A"/>
+    <circle cx="112" cy="56" r="26" fill="url(#amberGlow)" opacity="0.4"/>
+    <text x="112" y="63" text-anchor="middle" font-size="28">🍇</text>
+    <text x="16" y="122" font-family="sans-serif" font-size="13" font-weight="bold" fill="#FFFBEB">Kenya Nyeri Washed</text>
+    <text x="16" y="138" font-family="sans-serif" font-size="11" fill="#F59E0B">Blackcurrant • Grapefruit • Cane</text>
+    <text x="16" y="162" font-family="sans-serif" font-size="10" fill="#A8A29E">SL28 &amp; SL34 • Crisp Acid</text>
+    <rect x="146" y="152" width="64" height="24" rx="6" fill="#F59E0B"/>
+    <text x="178" y="168" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1C1917">Kalita</text>
+  </g>
+</svg>

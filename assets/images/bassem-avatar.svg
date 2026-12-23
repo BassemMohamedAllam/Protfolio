@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="cyberBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1128"/>
+      <stop offset="40%" stop-color="#101935"/>
+      <stop offset="100%" stop-color="#060B19"/>
+    </linearGradient>
+
+    <!-- Neon Accents -->
+    <linearGradient id="neonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+
+    <linearGradient id="glowCircle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Glass Surface -->
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="60%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <!-- Filters for Glow -->
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="25" result="blur" />
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="600" height="700" rx="36" fill="url(#cyberBg)"/>
+
+  <!-- Ambient Glow Orbs -->
+  <circle cx="150" cy="180" r="160" fill="#3B82F6" opacity="0.18" filter="url(#softGlow)"/>
+  <circle cx="450" cy="520" r="180" fill="#8B5CF6" opacity="0.18" filter="url(#softGlow)"/>
+
+  <!-- Tech Grid Background Pattern -->
+  <g opacity="0.08" stroke="#38BDF8" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="700"/>
+    <line x1="180" y1="0" x2="180" y2="700"/>
+    <line x1="300" y1="0" x2="300" y2="700"/>
+    <line x1="420" y1="0" x2="420" y2="700"/>
+    <line x1="540" y1="0" x2="540" y2="700"/>
+    <line x1="0" y1="120" x2="600" y2="120"/>
+    <line x1="0" y1="240" x2="600" y2="240"/>
+    <line x1="0" y1="360" x2="600" y2="360"/>
+    <line x1="0" y1="480" x2="600" y2="480"/>
+    <line x1="0" y1="600" x2="600" y2="600"/>
+  </g>
+
+  <!-- Glowing Orbit Ring Behind Character -->
+  <ellipse cx="300" cy="340" rx="210" ry="210" fill="none" stroke="url(#neonGradient)" stroke-width="2" opacity="0.35" stroke-dasharray="10 8"/>
+  <circle cx="300" cy="340" r="180" fill="none" stroke="#60A5FA" stroke-width="1.5" opacity="0.25"/>
+
+  <!-- Code Matrix Snippets Floating in Background -->
+  <g font-family="JetBrains Mono, monospace" font-size="12" fill="#818CF8" opacity="0.3">
+    <text x="50" y="80">&lt;asp:net-core&gt;</text>
+    <text x="430" y="110">const [dev] = useState()</text>
+    <text x="60" y="620">IRepository&lt;User&gt;</text>
+    <text x="440" y="640">await Task.WhenAll()</text>
+  </g>
+
+  <!-- Stylized Character Silhouette & Visual Representation -->
+  <g transform="translate(0, 40)">
+    <!-- Back Glow for head/shoulders -->
+    <ellipse cx="300" cy="320" rx="140" ry="170" fill="url(#neonGradient)" opacity="0.2" filter="url(#neonGlow)"/>
+
+    <!-- Shoulders & Dark Tech Hoodie -->
+    <path d="M120 620 C130 500, 200 440, 300 440 C400 440, 470 500, 480 620 L490 660 L110 660 Z" fill="url(#hoodieGrad)" stroke="rgba(99, 102, 241, 0.4)" stroke-width="2"/>
+    
+    <!-- Hoodie Seam / Tech Line Accents -->
+    <path d="M260 480 L260 620" stroke="#3B82F6" stroke-width="2.5" opacity="0.6"/>
+    <path d="M340 480 L340 620" stroke="#8B5CF6" stroke-width="2.5" opacity="0.6"/>
+    <path d="M220 540 L180 620" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+    <path d="M380 540 L420 620" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+
+    <!-- Neck & Tech Collar -->
+    <path d="M265 420 L335 420 L345 470 L255 470 Z" fill="#E2E8F0" opacity="0.1"/>
+    <path d="M275 390 L325 390 L335 435 L265 435 Z" fill="#D97706" opacity="0.8"/>
+
+    <!-- Head / Jaw Shape -->
+    <path d="M245 280 C245 220, 355 220, 355 280 C355 350, 335 395, 300 395 C265 395, 245 350, 245 280 Z" fill="#FBBF24"/>
+
+    <!-- Face Depth Shadow -->
+    <path d="M248 300 C250 360, 280 392, 300 395 C295 395, 275 375, 265 340 C255 305, 248 300, 248 300 Z" fill="#D97706" opacity="0.3"/>
+
+    <!-- Hair (Modern textured developer cut) -->
+    <path d="M235 270 C230 200, 280 180, 330 180 C370 180, 375 220, 370 260 C365 240, 350 205, 310 205 C270 205, 250 230, 245 270 Z" fill="#0F172A"/>
+    <path d="M240 260 C250 195, 305 185, 350 195 C370 200, 365 235, 360 250 C345 210, 315 200, 275 215 C255 225, 245 245, 240 260 Z" fill="#1E293B"/>
+
+    <!-- High-tech Sleek Cyber Glasses -->
+    <rect x="250" y="275" width="42" height="24" rx="6" fill="#0A0F1D" stroke="#38BDF8" stroke-width="2.5" opacity="0.95"/>
+    <rect x="308" y="275" width="42" height="24" rx="6" fill="#0A0F1D" stroke="#818CF8" stroke-width="2.5" opacity="0.95"/>
+    <line x1="292" y1="287" x2="308" y2="287" stroke="#38BDF8" stroke-width="2.5"/>
+    <!-- Glass Reflex Glare -->
+    <path d="M255 280 L285 280" stroke="#FFFFFF" stroke-width="1.8" opacity="0.8" stroke-linecap="round"/>
+    <path d="M313 280 L343 280" stroke="#FFFFFF" stroke-width="1.8" opacity="0.8" stroke-linecap="round"/>
+
+    <!-- Subtle Smile / Friendly Developer expression -->
+    <path d="M285 350 Q300 360 315 350" fill="none" stroke="#92400E" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Groomed Beard Line -->
+    <path d="M255 320 C265 375, 280 395, 300 395 C320 395, 335 375, 345 320 C335 370, 320 388, 300 388 C280 388, 265 370, 255 320 Z" fill="#1E293B" opacity="0.4"/>
+  </g>
+
+  <!-- Glowing Futuristic HUD Badges & Floating Elements -->
+  <!-- Upper Left Badge: .NET Specialist -->
+  <g transform="translate(45, 140)">
+    <rect width="130" height="42" rx="21" fill="url(#glassCard)" stroke="rgba(99, 102, 241, 0.5)" stroke-width="1.5"/>
+    <circle cx="24" cy="21" r="10" fill="#8B5CF6"/>
+    <text x="24" y="25" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">#C</text>
+    <text x="44" y="25" font-family="sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">ASP.NET</text>
+  </g>
+
+  <!-- Upper Right Badge: React Engineer -->
+  <g transform="translate(420, 190)">
+    <rect width="135" height="42" rx="21" fill="url(#glassCard)" stroke="rgba(59, 130, 246, 0.5)" stroke-width="1.5"/>
+    <circle cx="24" cy="21" r="10" fill="#3B82F6"/>
+    <text x="24" y="25" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">⚛</text>
+    <text x="44" y="25" font-family="sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">React.js</text>
+  </g>
+
+  <!-- Outer Cyber Border Overlay -->
+  <rect x="12" y="12" width="576" height="676" rx="28" fill="none" stroke="url(#neonGradient)" stroke-width="2" opacity="0.4"/>
+
+  <!-- Corner Tech Accents -->
+  <path d="M25 55 L25 25 L55 25" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  <path d="M575 55 L575 25 L545 25" fill="none" stroke="#A855F7" stroke-width="3" stroke-linecap="round"/>
+  <path d="M25 645 L25 675 L55 675" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  <path d="M575 645 L575 675 L545 675" fill="none" stroke="#A855F7" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Live Pulse Dot -->
+  <circle cx="530" cy="55" r="5" fill="#10B981" filter="url(#neonGlow)"/>
+  <circle cx="530" cy="55" r="9" fill="none" stroke="#10B981" opacity="0.6"/>
+</svg>

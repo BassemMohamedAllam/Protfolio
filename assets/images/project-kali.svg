@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="kaliBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E21"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="kaliCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="neonEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="neonPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="softGlowK">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#kaliBg)"/>
+
+  <!-- Top Window Header Bar -->
+  <rect width="800" height="42" fill="#0B132B"/>
+  <circle cx="24" cy="21" r="6" fill="#EF4444" opacity="0.8"/>
+  <circle cx="44" cy="21" r="6" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="64" cy="21" r="6" fill="#10B981" opacity="0.8"/>
+  <rect x="250" y="9" width="300" height="24" rx="12" fill="#1E293B" opacity="0.6"/>
+  <text x="400" y="25" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#94A3B8">kali-pharmacy.sys/dashboard/inventory</text>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="42" width="180" height="458" fill="#0A0F22" stroke="#1E293B" stroke-width="1"/>
+  <!-- Logo -->
+  <g transform="translate(20, 65)">
+    <rect width="32" height="32" rx="8" fill="url(#neonEmerald)"/>
+    <text x="16" y="21" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="16" fill="#060B19">⚕</text>
+    <text x="42" y="16" font-family="sans-serif" font-weight="bold" font-size="14" fill="#F8FAFC">KALI Rx</text>
+    <text x="42" y="29" font-family="sans-serif" font-size="9" fill="#10B981">PHARMACY V2.4</text>
+  </g>
+
+  <!-- Sidebar Nav Links -->
+  <g transform="translate(20, 130)" font-family="sans-serif" font-size="12">
+    <!-- Active Link -->
+    <rect x="-8" y="0" width="160" height="34" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="1"/>
+    <text x="10" y="22" fill="#10B981" font-weight="600">📊 Overview</text>
+    
+    <text x="10" y="62" fill="#94A3B8">📦 Stock Control</text>
+    <text x="10" y="102" fill="#94A3B8">💊 Prescription Rx</text>
+    <text x="10" y="142" fill="#94A3B8">🧾 POS &amp; Billing</text>
+    <text x="10" y="182" fill="#94A3B8">👥 Suppliers</text>
+    <text x="10" y="222" fill="#94A3B8">🔒 Session Auth</text>
+  </g>
+
+  <!-- Main Content Area -->
+  <!-- Top Stat Cards -->
+  <g transform="translate(204, 60)">
+    <!-- Card 1: Active Medicines -->
+    <rect x="0" y="0" width="180" height="85" rx="12" fill="url(#kaliCard)" stroke="rgba(16, 185, 129, 0.3)" stroke-width="1"/>
+    <text x="16" y="26" font-family="sans-serif" font-size="11" fill="#94A3B8">Total Medicines</text>
+    <text x="16" y="56" font-family="sans-serif" font-size="24" font-weight="bold" fill="#F8FAFC">3,420</text>
+    <text x="16" y="74" font-family="sans-serif" font-size="10" fill="#10B981">↑ +14% this month</text>
+
+    <!-- Card 2: Low Stock Alert -->
+    <rect x="195" y="0" width="180" height="85" rx="12" fill="url(#kaliCard)" stroke="rgba(239, 68, 68, 0.4)" stroke-width="1"/>
+    <text x="211" y="26" font-family="sans-serif" font-size="11" fill="#F87171">⚠️ Low Stock Alerts</text>
+    <text x="211" y="56" font-family="sans-serif" font-size="24" font-weight="bold" fill="#EF4444">18</text>
+    <text x="211" y="74" font-family="sans-serif" font-size="10" fill="#94A3B8">Requires restocking</text>
+
+    <!-- Card 3: Normalized DB Queries -->
+    <rect x="390" y="0" width="186" height="85" rx="12" fill="url(#kaliCard)" stroke="rgba(99, 102, 241, 0.3)" stroke-width="1"/>
+    <text x="406" y="26" font-family="sans-serif" font-size="11" fill="#A5B4FC">DB Latency (MySQL)</text>
+    <text x="406" y="56" font-family="sans-serif" font-size="24" font-weight="bold" fill="#818CF8">1.8 ms</text>
+    <text x="406" y="74" font-family="sans-serif" font-size="10" fill="#34D399">3NF Normalized Schema</text>
+  </g>
+
+  <!-- Table Container (Medicine Inventory) -->
+  <g transform="translate(204, 165)">
+    <rect x="0" y="0" width="576" height="290" rx="14" fill="#0F172A" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    
+    <!-- Table Header -->
+    <rect x="0" y="0" width="576" height="38" rx="14" fill="#1E293B" opacity="0.6"/>
+    <text x="20" y="24" font-family="sans-serif" font-size="12" font-weight="bold" fill="#E2E8F0">Drug Item &amp; Dosage</text>
+    <text x="220" y="24" font-family="sans-serif" font-size="12" font-weight="bold" fill="#E2E8F0">Batch / Expiry</text>
+    <text x="350" y="24" font-family="sans-serif" font-size="12" font-weight="bold" fill="#E2E8F0">Quantity</text>
+    <text x="470" y="24" font-family="sans-serif" font-size="12" font-weight="bold" fill="#E2E8F0">Status</text>
+
+    <!-- Row 1 -->
+    <line x1="0" y1="40" x2="576" y2="40" stroke="rgba(255,255,255,0.05)"/>
+    <text x="20" y="72" font-family="sans-serif" font-size="12" fill="#F8FAFC">Amoxicillin Clavulanate 1g</text>
+    <text x="20" y="86" font-family="sans-serif" font-size="10" fill="#64748B">SKU: AMX-9022</text>
+    <text x="220" y="76" font-family="sans-serif" font-size="12" fill="#94A3B8">B-944 • 11/2027</text>
+    <text x="350" y="76" font-family="sans-serif" font-size="12" fill="#F8FAFC">850 boxes</text>
+    <rect x="470" y="60" width="85" height="22" rx="6" fill="rgba(16, 185, 129, 0.15)"/>
+    <text x="512" y="75" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="600" fill="#34D399">In Stock</text>
+
+    <!-- Row 2 -->
+    <line x1="0" y1="102" x2="576" y2="102" stroke="rgba(255,255,255,0.05)"/>
+    <text x="20" y="132" font-family="sans-serif" font-size="12" fill="#F8FAFC">Panadol Extra 500mg</text>
+    <text x="20" y="146" font-family="sans-serif" font-size="10" fill="#64748B">SKU: PAN-1044</text>
+    <text x="220" y="136" font-family="sans-serif" font-size="12" fill="#94A3B8">B-102 • 05/2026</text>
+    <text x="350" y="136" font-family="sans-serif" font-size="12" fill="#F8FAFC">12 boxes</text>
+    <rect x="470" y="120" width="85" height="22" rx="6" fill="rgba(239, 68, 68, 0.2)"/>
+    <text x="512" y="135" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="600" fill="#F87171">Low Alert</text>
+
+    <!-- Row 3 -->
+    <line x1="0" y1="162" x2="576" y2="162" stroke="rgba(255,255,255,0.05)"/>
+    <text x="20" y="192" font-family="sans-serif" font-size="12" fill="#F8FAFC">Ceftriaxone 1g Vial</text>
+    <text x="20" y="206" font-family="sans-serif" font-size="10" fill="#64748B">SKU: CEF-5510</text>
+    <text x="220" y="196" font-family="sans-serif" font-size="12" fill="#94A3B8">B-433 • 08/2028</text>
+    <text x="350" y="196" font-family="sans-serif" font-size="12" fill="#F8FAFC">320 vials</text>
+    <rect x="470" y="180" width="85" height="22" rx="6" fill="rgba(16, 185, 129, 0.15)"/>
+    <text x="512" y="195" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="600" fill="#34D399">In Stock</text>
+
+    <!-- Row 4 -->
+    <line x1="0" y1="222" x2="576" y2="222" stroke="rgba(255,255,255,0.05)"/>
+    <text x="20" y="252" font-family="sans-serif" font-size="12" fill="#F8FAFC">Omeprazole 20mg Caps</text>
+    <text x="20" y="266" font-family="sans-serif" font-size="10" fill="#64748B">SKU: OME-7891</text>
+    <text x="220" y="256" font-family="sans-serif" font-size="12" fill="#94A3B8">B-881 • 01/2027</text>
+    <text x="350" y="256" font-family="sans-serif" font-size="12" fill="#F8FAFC">410 boxes</text>
+    <rect x="470" y="240" width="85" height="22" rx="6" fill="rgba(16, 185, 129, 0.15)"/>
+    <text x="512" y="255" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="600" fill="#34D399">In Stock</text>
+  </g>
+
+  <!-- Floating Tech Badge Overlay -->
+  <g transform="translate(620, 20)">
+    <rect width="160" height="30" rx="15" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+    <text x="80" y="19" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#38BDF8">PHP 8.2 • MySQL • MVC</text>
+  </g>
+</svg>

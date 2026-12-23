@@ -1,0 +1,1907 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bassem Mohamed Allam | Full-Stack .NET Developer &amp; Computer Science Student</title>
+  <meta name="description" content="Portfolio of Bassem Mohamed Allam - Full-Stack .NET Developer and Computer Science &amp; Statistics student at Sohag University. Founder of Masaar Student Team, DEPI Trainee, and NTI Graduate.">
+  <meta name="author" content="Bassem Mohamed Allam">
+
+  <!-- OpenGraph / Social Meta Tags -->
+  <meta property="og:title" content="Bassem Mohamed Allam | Full-Stack .NET Developer">
+  <meta property="og:description" content="Building robust web applications, scalable backend systems, and clean digital experiences.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon Brand Logo -->
+  <link rel="icon" type="image/png" href="assets/images/brand-logo.png">
+  <link rel="apple-touch-icon" href="assets/images/brand-logo.png">
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            cyberNavy: '#060B19',
+            cyberDark: '#0A1128',
+            cyberGlass: '#111A36',
+            neonBlue: '#3B82F6',
+            neonPurple: '#8B5CF6',
+            neonCyan: '#06B6D4',
+            neonGreen: '#10B981',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Dark Cyber Glassmorphism Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-slate-100 antialiased selection:bg-purple-600/40 selection:text-white">
+
+  <!-- INTERACTIVE PARTICLE CANVAS BACKGROUND (TEMPORARILY DISABLED — uncomment to re-enable) -->
+  <!-- <canvas id="particle-canvas"></canvas> -->
+
+  <!-- =====================================================================
+       1. DUAL NAVIGATION SYSTEM: LEFT VERTICAL FLOATING DOCK NAVBAR
+       ===================================================================== -->
+  <nav class="vertical-dock" aria-label="Quick Section Navigation">
+    <!-- 1. Home -->
+    <a href="#hero" class="dock-item active" aria-label="Home">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+      <span class="dock-tooltip">🏠 Home</span>
+    </a>
+
+    <!-- 2. About -->
+    <a href="#about" class="dock-item" aria-label="About Me">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+      <span class="dock-tooltip">👤 About</span>
+    </a>
+
+    <!-- 3. Skills -->
+    <a href="#skills" class="dock-item" aria-label="Technical Skills">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+      <span class="dock-tooltip">🛠️ Skills</span>
+    </a>
+
+    <!-- 4. Services -->
+    <a href="#services" class="dock-item" aria-label="Services Offered">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+      <span class="dock-tooltip">⚡ Services</span>
+    </a>
+
+    <!-- 5. Experience -->
+    <a href="#experience" class="dock-item" aria-label="Experience &amp; Leadership">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      <span class="dock-tooltip">💼 Experience</span>
+    </a>
+
+    <!-- 6. Projects -->
+    <a href="#projects" class="dock-item" aria-label="Featured Projects">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/></svg>
+      <span class="dock-tooltip">📁 Projects</span>
+    </a>
+
+    <!-- 7. Education & Certifications -->
+    <a href="#education" class="dock-item" aria-label="Education &amp; Certifications">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+      <span class="dock-tooltip">🎓 Education</span>
+    </a>
+
+    <!-- 8. Testimonials -->
+    <a href="#testimonials" class="dock-item" aria-label="Testimonials">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+      <span class="dock-tooltip">💬 Reviews</span>
+    </a>
+
+    <!-- 9. Contact -->
+    <a href="#contact" class="dock-item" aria-label="Contact">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      <span class="dock-tooltip">✉️ Contact</span>
+    </a>
+  </nav>
+
+  <!-- =====================================================================
+       TOP SECONDARY MINIMAL BAR
+       ===================================================================== -->
+  <header class="top-bar py-3 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <!-- Brand Logo & Name -->
+      <a href="#hero" class="brand-logo-container group" aria-label="Bassem Mohamed Allam Homepage">
+        <div class="brand-logo-frame">
+          <img src="assets/images/brand-logo.png" alt="Bassem Mohamed Allam Logo" width="42" height="42">
+        </div>
+        <div class="hidden sm:block text-left leading-tight">
+          <div class="text-sm font-bold tracking-tight text-white group-hover:text-blue-400 transition-colors">Bassem Mohamed Allam</div>
+          <div class="text-[11px] font-mono text-indigo-300">Full-Stack .NET Developer</div>
+        </div>
+      </a>
+
+      <!-- Right Action Items: Theme Toggle & Glowing Hire Me Button -->
+      <div class="flex items-center gap-3 sm:gap-4">
+        <!-- Theme Toggle Switcher -->
+        <!-- <button id="theme-toggle-btn" class="glass-pill p-2 sm:px-3 sm:py-2 rounded-xl flex items-center gap-2 hover:border-indigo-400 text-sm font-medium transition-all" aria-label="Toggle Theme">
+          <span id="theme-icon">
+            <svg class="w-5 h-5 text-indigo-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+          </span>
+          <span class="hidden md:inline text-xs text-slate-300">Theme</span>
+        </button> -->
+        <!-- Download CV Modal Trigger -->
+            <button class="open-cv-modal-btn btn-glass-outline px-5 py-3.5 rounded-xl font-semibold text-sm sm:text-base flex items-center gap-2 group" aria-label="Resume and CV options">
+              <span>View CV</span>
+              <span class="text-blue-400 group-hover:-translate-y-0.5 transition-transform">📄</span>
+            </button>
+
+        <!-- "Get in Touch" Glowing Button -->
+        <a href="#contact" class="btn-neon-gradient px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Get in Touch</span>
+          <svg class="w-4 h-4 ml-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN WRAPPER (Offset to allow space for Left Dock on Desktop)
+       ===================================================================== -->
+  <main class="relative-content lg:pl-28 transition-all">
+
+    <!-- ===================================================================
+         1. HERO SECTION
+         =================================================================== -->
+    <section id="hero" class="min-h-[calc(100vh-60px)] flex flex-col justify-center py-12 md:py-20 px-4 sm:px-8 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- Hero Left Side Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Small Status Badge -->
+          
+
+          <!-- Main Heading -->
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.12]">
+            <!-- Hi, I'm  -->
+            
+            
+            <br class="hidden sm:inline" />
+            <span class="typewriter-wrapper font-black" aria-label="Bassem Mohamed Allam"><span class="typewriter-ghost" aria-hidden="true">Bassem Mohamed Allam</span><span class="typewriter-live" aria-hidden="true"><span id="hero-name-typewriter" class="text-gradient-neon" data-text="Bassem Mohamed Allam">Bassem Mohamed Allam</span><span class="typewriter-cursor"></span></span></span>
+          </h1>
+
+          <!-- Role / Headline with Tech Badge -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <span class="text-xl sm:text-2xl font-bold text-slate-100">Full-Stack .NET Developer &amp; Computer Science Student</span>
+          </div>
+
+          <!-- Tagline -->
+          <!-- <p class="text-lg sm:text-xl font-semibold text-blue-300 leading-snug">
+            Building robust web applications, scalable backend systems, and clean digital experiences.
+          </p> -->
+
+          <!-- Sub-Text -->
+          <p class="text-base text-slate-300/90 leading-relaxed max-w-2xl font-normal">
+            Third-year Computer Science &amp; Statistics student at Sohag University. Focused on ASP.NET Core, clean architecture, and modern full-stack web solutions.
+          </p>
+
+          <!-- Core Stack Pills Row -->
+          <div class="pt-1 flex flex-wrap items-center gap-2.5 text-xs font-mono">
+            <span class="tech-pill-badge border-blue-500/40 text-blue-300">
+              <span class="w-2 h-2 rounded-full bg-blue-400"></span>
+              ASP.NET Core
+            </span>
+            <span class="tech-pill-badge border-purple-500/40 text-purple-300">
+              <span class="w-2 h-2 rounded-full bg-purple-400"></span>
+              C# &amp; EF Core
+            </span>
+            <span class="tech-pill-badge border-cyan-500/40 text-cyan-300">
+              <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+              React.js &amp; Frontend
+            </span>
+            <span class="tech-pill-badge border-emerald-500/40 text-emerald-300">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              SQL Server &amp; N-Tier
+            </span>
+          </div>
+
+          <!-- CTA Action Buttons -->
+          <div class="pt-4 flex flex-wrap items-center gap-4">
+            <!-- View Projects Button -->
+            <a href="#projects" class="btn-neon-gradient px-6 py-3.5 rounded-xl font-bold text-sm sm:text-base flex items-center gap-2 shadow-lg group">
+              <span>View Projects</span>
+              <span class="transition-transform group-hover:translate-x-1 group-hover:-translate-y-0.5">↗</span>
+            </a>
+            <!-- Get in Touch Button -->
+            <a href="#education" class="btn-glass-outline px-6 py-3.5 rounded-xl font-semibold text-sm sm:text-base flex items-center gap-2">
+              <span>Certificates</span>
+              <span>⭐</span>
+            </a>
+            <!-- Download CV Modal Trigger
+            <button class="open-cv-modal-btn btn-glass-outline px-5 py-3.5 rounded-xl font-semibold text-sm sm:text-base flex items-center gap-2 group" aria-label="Resume and CV options">
+              <span>View CV</span>
+              <span class="text-blue-400 group-hover:-translate-y-0.5 transition-transform">📄</span>
+            </button> -->
+          </div>
+
+          <!-- FIND ME ON Row -->
+          <div class="pt-6 border-t border-slate-800/80 flex items-center gap-4">
+            <span class="font-mono text-xs uppercase tracking-wider text-slate-400">CONNECT:</span>
+            <div class="flex items-center gap-3">
+              <!-- GitHub -->
+              <a href="https://github.com/BassemMohamedAllam" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-slate-900/80 border border-slate-700/60 flex items-center justify-center text-slate-300 hover:text-white hover:border-blue-400 hover:shadow-[0_0_12px_rgba(59,130,246,0.6)] transition-all" aria-label="GitHub Profile">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/bassem-mohamed-dev/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-slate-900/80 border border-slate-700/60 flex items-center justify-center text-slate-300 hover:text-white hover:border-blue-400 hover:shadow-[0_0_12px_rgba(59,130,246,0.6)] transition-all" aria-label="LinkedIn Profile">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+
+              <!-- Email -->
+              <a href="mailto:b01102206962@gmail.com" class="w-9 h-9 rounded-full bg-slate-900/80 border border-slate-700/60 flex items-center justify-center text-slate-300 hover:text-white hover:border-purple-400 hover:shadow-[0_0_12px_rgba(139,92,246,0.6)] transition-all" aria-label="Direct Email">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </a>
+
+              <!-- WhatsApp -->
+              <a href="https://wa.me/201102206962" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-slate-900/80 border border-slate-700/60 flex items-center justify-center text-slate-300 hover:text-emerald-400 hover:border-emerald-400 hover:shadow-[0_0_12px_rgba(16,185,129,0.6)] transition-all" aria-label="WhatsApp Chat">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Side Content: 3D Photo Card & Floating Badges -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="photo-card-container w-full max-w-sm sm:max-w-md" data-tilt data-tilt-max="14">
+            <div class="photo-card-inner">
+              
+              <!-- Framed Photo Card -->
+              <div class="photo-card-frame glow-border p-2">
+                <img src="assets/images/bassem-profile.jpg" onerror="this.onerror=null; this.src='assets/images/bassem-avatar.svg';" alt="Bassem Mohamed Allam Portrait" class="photo-card-img" loading="eager">
+                <div class="card-glare"></div>
+              </div>
+
+              <!-- Floating Glass Badge: Top-Right -->
+              <div class="floating-badge floating-badge-tr">
+                <span class="text-blue-400 text-base">⚡</span>
+                <div>
+                  <div class="text-xs text-slate-300 font-mono">Full-Stack .NET</div>
+                  <div class="text-[11px] text-blue-400 font-semibold">C# &amp; ASP.NET Core</div>
+                </div>
+              </div>
+
+              <!-- Floating Glass Badge: Bottom-Left -->
+              <div class="floating-badge floating-badge-bl">
+                <span class="text-purple-400 text-base">👥</span>
+                <div>
+                  <div class="text-xs text-slate-300 font-mono">Masaar Team</div>
+                  <div class="text-[11px] text-purple-400 font-semibold">Founder &amp; Leader</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Animated Mouse Scroll Indicator -->
+      <div class="pt-16 pb-4 flex justify-center">
+        <a href="#about" class="mouse-scroll-indicator hover:text-blue-400 transition-colors" aria-label="Scroll to About Me">
+          <div class="mouse-icon">
+            <div class="mouse-wheel"></div>
+          </div>
+          <span>Scroll Down</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. ABOUT ME SECTION
+         =================================================================== -->
+    <section id="about" class="py-20 px-4 sm:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
+      
+      <div class="mb-14">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-500/10 border border-blue-500/20 text-blue-400 font-mono text-xs uppercase tracking-wider mb-3">
+          <span>01</span>  PROFILE &amp; VISION
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">About Me</h2>
+        <!-- <p class="text-slate-400 mt-2 max-w-2xl text-base">Passionate developer, technical student team leader, and continuous learner.</p> -->
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Authentic Human-Written Narrative Card (Left) -->
+        <div class="lg:col-span-7 glass-card rounded-2xl p-6 sm:p-8 space-y-5">
+          <!-- <h3 class="text-xl sm:text-2xl font-bold text-white flex items-center gap-3">
+            <span class="text-blue-400 font-mono">01.1</span>
+            Building Clean Code &amp; Strong Tech Communities
+          </h3> -->
+
+          <p class="text-slate-200 leading-relaxed text-base sm:text-lg">
+            Hello! I’m <strong class="text-white font-semibold">Bassem Mohamed Allam</strong>, a passionate Full-Stack .NET Developer based in Sohag, Egypt. I’m currently pursuing my Bachelor’s degree in Computer Science and Statistics at Sohag University.
+          </p>
+
+          <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+            Beyond code, I am the Founder and Leader of <strong>'Masaar'</strong>, a student technical initiative dedicated to guiding aspiring developers and building a strong tech community at Sohag University. I am also currently undergoing advanced full-stack training in the Digital Egypt Pioneers Initiative (DEPI).
+          </p>
+
+          <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+            I focus on writing clean, maintainable code, designing scalable backend systems, and transforming real-world business requirements into fast, user-friendly digital products.
+          </p>
+
+          <!-- Core Focus Badges -->
+          <!-- <div class="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="p-4 rounded-xl bg-slate-900/60 border border-indigo-500/20 flex items-start gap-3">
+              <span class="text-xl">🚀</span>
+              <div>
+                <div class="text-sm font-bold text-white">Masaar Student Team</div>
+                <div class="text-xs text-slate-400">Founder &amp; Team Leader mentoring junior developers</div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-900/60 border border-indigo-500/20 flex items-start gap-3">
+              <span class="text-xl">⚙️</span>
+              <div>
+                <div class="text-sm font-bold text-white">Enterprise .NET Solutions</div>
+                <div class="text-xs text-slate-400">Clean Architecture, N-Tier, EF Core &amp; SQL Server</div>
+              </div>
+            </div>
+          </div> -->
+        </div>
+
+        <!-- Metric & Highlights Grid (Right) -->
+        <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+          
+          <!-- Stat 1: Academics -->
+          <div class="glass-card rounded-2xl p-6 text-center space-y-2 border-indigo-500/30">
+            <div class="text-3xl sm:text-4xl font-extrabold text-blue-400 font-mono">3rd Year</div>
+            <div class="text-xs uppercase font-mono tracking-wider text-slate-300">CS &amp; Statistics</div>
+            <div class="text-[11px] text-slate-400">Sohag University</div>
+          </div>
+
+          <!-- Stat 2: Masaar Initiative -->
+          <div class="glass-card rounded-2xl p-6 text-center space-y-2 border-purple-500/30">
+            <div class="text-3xl sm:text-4xl font-extrabold text-purple-400 font-mono">Masaar</div>
+            <div class="text-xs uppercase font-mono tracking-wider text-slate-300">Founder &amp; Leader</div>
+            <div class="text-[11px] text-slate-400">Student Tech Team</div>
+          </div>
+
+          <!-- Stat 3: DEPI Fellowship -->
+          <div class="glass-card rounded-2xl p-6 text-center space-y-2 border-emerald-500/30">
+            <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono">DEPI</div>
+            <div class="text-xs uppercase font-mono tracking-wider text-slate-300">Full-Stack .NET</div>
+            <div class="text-[11px] text-slate-400">Advanced Trainee</div>
+          </div>
+
+          <!-- Stat 4: NTI Training -->
+          <div class="glass-card rounded-2xl p-6 text-center space-y-2 border-cyan-500/30">
+            <div class="text-3xl sm:text-4xl font-extrabold text-cyan-400 font-mono">NTI</div>
+            <div class="text-xs uppercase font-mono tracking-wider text-slate-300">Front-End Trainee</div>
+            <div class="text-[11px] text-slate-400">Certified Graduate</div>
+          </div>
+
+          <!-- Full Width Core Value Card -->
+          <!-- <div class="col-span-2 glass-card rounded-2xl p-5 border-blue-500/20 bg-blue-950/20">
+            <div class="flex items-center gap-3 mb-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-blue-400"></span>
+              <span class="text-xs font-mono font-bold uppercase tracking-wider text-blue-300">Engineering Standard</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300">
+              "Focused on writing clean, maintainable code, designing scalable backend systems, and transforming real-world business requirements into fast, user-friendly digital products."
+            </p>
+          </div> -->
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. TECHNICAL SKILLS & TECH STACK SECTION
+         =================================================================== -->
+    <section id="skills" class="py-20 px-4 sm:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-mono text-xs uppercase tracking-wider mb-3">
+            <span>02</span>  TECH STACK
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Technical Skills</h2>
+          <!-- <p class="text-slate-400 mt-2 max-w-xl text-base">Categorized breakdown of programming languages, frameworks, architecture, and developer tooling.</p> -->
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap items-center gap-2 p-1.5 rounded-xl bg-slate-900/80 border border-indigo-500/20 backdrop-blur-md">
+          <button class="skill-category-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white border border-blue-400 transition-all" data-filter="all">All</button>
+          <button class="skill-category-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/60 text-slate-300 border border-indigo-500/20 hover:text-white transition-all" data-filter="languages">Languages</button>
+          <button class="skill-category-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/60 text-slate-300 border border-indigo-500/20 hover:text-white transition-all" data-filter="frameworks">Frameworks</button>
+          <button class="skill-category-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/60 text-slate-300 border border-indigo-500/20 hover:text-white transition-all" data-filter="databases">Databases &amp; Architecture</button>
+          <button class="skill-category-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/60 text-slate-300 border border-indigo-500/20 hover:text-white transition-all" data-filter="tools">Tools</button>
+        </div>
+      </div>
+
+      <!-- 4 Explicit Structured Skill Categories -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- CATEGORY 1: Languages -->
+        <div class="skill-card-group glass-card rounded-2xl p-6 sm:p-7 border-blue-500/30" data-category="languages">
+          <div class="flex items-center justify-between mb-5">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-blue-500/20 border border-blue-500/40 flex items-center justify-center text-blue-400 font-bold text-lg">
+                💻
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">Programming Languages</h3>
+                <div class="text-xs text-blue-300 font-mono">Foundations &amp; Web Syntax</div>
+              </div>
+            </div>
+            <span class="text-xs font-mono font-semibold text-slate-400 bg-slate-900/80 px-2.5 py-1 rounded-md border border-slate-700">7 Core Languages</span>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-300 mb-5 leading-relaxed">
+            Strong algorithmic foundation in statically typed systems (C#, C++) alongside dynamic web languages (JavaScript, PHP) and database querying (SQL).
+          </p>
+
+          <div class="flex flex-wrap gap-2">
+            <span class="tech-pill-badge text-xs border-blue-500/40 text-blue-300">C#</span>
+            <span class="tech-pill-badge text-xs border-blue-500/40 text-blue-300">C++</span>
+            <span class="tech-pill-badge text-xs border-purple-500/40 text-purple-300">PHP</span>
+            <span class="tech-pill-badge text-xs border-amber-500/40 text-amber-300">JavaScript (ES6+)</span>
+            <span class="tech-pill-badge text-xs border-cyan-500/40 text-cyan-300">SQL</span>
+            <span class="tech-pill-badge text-xs border-slate-600 text-slate-300">HTML5</span>
+            <span class="tech-pill-badge text-xs border-slate-600 text-slate-300">CSS3</span>
+          </div>
+        </div>
+
+        <!-- CATEGORY 2: Frameworks & Libraries -->
+        <div class="skill-card-group glass-card rounded-2xl p-6 sm:p-7 border-purple-500/30" data-category="frameworks">
+          <div class="flex items-center justify-between mb-5">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-purple-400 font-bold text-lg">
+                ⚡
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">Frameworks &amp; Libraries</h3>
+                <div class="text-xs text-purple-300 font-mono">Enterprise &amp; Client-Side</div>
+              </div>
+            </div>
+            <span class="text-xs font-mono font-semibold text-slate-400 bg-slate-900/80 px-2.5 py-1 rounded-md border border-slate-700">Modern Stacks</span>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-300 mb-5 leading-relaxed">
+            Specialized in enterprise ASP.NET Core MVC and ORM mapping with Entity Framework Core, complemented by responsive modern frontend libraries.
+          </p>
+
+          <div class="flex flex-wrap gap-2">
+            <span class="tech-pill-badge text-xs border-purple-500/40 text-purple-300">ASP.NET Core MVC</span>
+            <span class="tech-pill-badge text-xs border-purple-500/40 text-purple-300">Entity Framework Core</span>
+            <span class="tech-pill-badge text-xs border-cyan-500/40 text-cyan-300">React.js</span>
+            <span class="tech-pill-badge text-xs border-cyan-500/40 text-cyan-300">Tailwind CSS</span>
+            <span class="tech-pill-badge text-xs border-indigo-500/40 text-indigo-300">Bootstrap</span>
+          </div>
+        </div>
+
+        <!-- CATEGORY 3: Databases & Architecture -->
+        <div class="skill-card-group glass-card rounded-2xl p-6 sm:p-7 border-emerald-500/30" data-category="databases">
+          <div class="flex items-center justify-between mb-5">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center text-emerald-400 font-bold text-lg">
+                🗄️
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">Databases &amp; Architecture</h3>
+                <div class="text-xs text-emerald-300 font-mono">Schema &amp; System Design</div>
+              </div>
+            </div>
+            <span class="text-xs font-mono font-semibold text-slate-400 bg-slate-900/80 px-2.5 py-1 rounded-md border border-slate-700">Scalable Systems</span>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-300 mb-5 leading-relaxed">
+            Architecting decoupled backend systems using N-Tier Architecture, relational schema normalization, query optimization, and transaction safety.
+          </p>
+
+          <div class="flex flex-wrap gap-2">
+            <span class="tech-pill-badge text-xs border-emerald-500/40 text-emerald-300">SQL Server</span>
+            <span class="tech-pill-badge text-xs border-emerald-500/40 text-emerald-300">MySQL</span>
+            <span class="tech-pill-badge text-xs border-blue-500/40 text-blue-300">N-Tier Architecture</span>
+            <span class="tech-pill-badge text-xs border-purple-500/40 text-purple-300">OOP (ITI Completed)</span>
+            <span class="tech-pill-badge text-xs border-indigo-500/40 text-indigo-300">Database Design &amp; Normalization</span>
+            <span class="tech-pill-badge text-xs border-emerald-500/40 text-emerald-300">Query Optimization</span>
+          </div>
+        </div>
+
+        <!-- CATEGORY 4: Tools & Environments -->
+        <div class="skill-card-group glass-card rounded-2xl p-6 sm:p-7 border-amber-500/30" data-category="tools">
+          <div class="flex items-center justify-between mb-5">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-amber-500/20 border border-amber-500/40 flex items-center justify-center text-amber-400 font-bold text-lg">
+                🛠️
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">Tools &amp; Environments</h3>
+                <div class="text-xs text-amber-300 font-mono">Workflow &amp; Debugging</div>
+              </div>
+            </div>
+            <span class="text-xs font-mono font-semibold text-slate-400 bg-slate-900/80 px-2.5 py-1 rounded-md border border-slate-700">Developer Workflow</span>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-300 mb-5 leading-relaxed">
+            Industry-standard toolsets for version control, collaborative development, enterprise compilation, Linux system fundamentals, and thorough API endpoint testing.
+          </p>
+
+          <div class="flex flex-wrap gap-2">
+            <span class="tech-pill-badge text-xs border-amber-500/40 text-amber-300">Git</span>
+            <span class="tech-pill-badge text-xs border-amber-500/40 text-amber-300">GitHub</span>
+            <span class="tech-pill-badge text-xs border-cyan-500/40 text-cyan-300">Linux Administration (ITI)</span>
+            <span class="tech-pill-badge text-xs border-purple-500/40 text-purple-300">Visual Studio 2022</span>
+            <span class="tech-pill-badge text-xs border-blue-500/40 text-blue-300">VS Code</span>
+            <span class="tech-pill-badge text-xs border-amber-500/40 text-amber-300">Postman</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. SERVICES OFFERED SECTION
+         =================================================================== -->
+    <section id="services" class="py-20 px-4 sm:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
+      
+      <!-- Section Header -->
+      <div class="mb-14">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-mono text-xs uppercase tracking-wider mb-3">
+          <span>03</span>  VALUE &amp; SOLUTIONS
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Services Offered</h2>
+        <!-- <p class="text-slate-400 mt-2 max-w-2xl text-base">Direct engineering solutions tailored for scalable products, business requirements, and developer teams.</p> -->
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Service 1: Full-Stack Web Development -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-blue-500/25 group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 text-2xl mb-5 group-hover:scale-110 transition-transform">
+              🌐
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Full-Stack Web Development</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              End-to-end web apps built with ASP.NET Core, C#, EF Core, and modern front-end technologies for high performance and responsiveness.
+            </p>
+          </div>
+          <div class="pt-5 mt-4 border-t border-slate-800/80 flex items-center gap-1.5 text-xs font-semibold text-blue-400 font-mono">
+            <span>ASP.NET Core &amp; Modern UI</span>
+          </div>
+        </div>
+
+        <!-- Service 2: Backend & RESTful API Architecture -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-purple-500/25 group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-purple-500/20 border border-purple-500/30 flex items-center justify-center text-purple-400 text-2xl mb-5 group-hover:scale-110 transition-transform">
+              🏛️
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Backend &amp; RESTful API Architecture</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              Secure, well-structured backend systems built using N-Tier Architecture and relational databases with maintainable business logic.
+            </p>
+          </div>
+          <div class="pt-5 mt-4 border-t border-slate-800/80 flex items-center gap-1.5 text-xs font-semibold text-purple-400 font-mono">
+            <span>N-Tier &amp; Relational Databases</span>
+          </div>
+        </div>
+
+        <!-- Service 3: E-Commerce & Payment Integration -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-cyan-500/25 group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-cyan-500/20 border border-cyan-500/30 flex items-center justify-center text-cyan-400 text-2xl mb-5 group-hover:scale-110 transition-transform">
+              💳
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">E-Commerce &amp; Payment Integration</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              Seamless online store features, dynamic product catalogs, and secure payment gateway integrations including Stripe API.
+            </p>
+          </div>
+          <div class="pt-5 mt-4 border-t border-slate-800/80 flex items-center gap-1.5 text-xs font-semibold text-cyan-400 font-mono">
+            <span>Stripe &amp; Secure Checkout</span>
+          </div>
+        </div>
+
+        <!-- Service 4: Technical Mentorship & Code Review -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-emerald-500/25 group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-2xl mb-5 group-hover:scale-110 transition-transform">
+              👥
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Technical Mentorship &amp; Code Review</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              Guiding junior developers, conducting structured code reviews, and hosting technical workshops through community leadership.
+            </p>
+          </div>
+          <div class="pt-5 mt-4 border-t border-slate-800/80 flex items-center gap-1.5 text-xs font-semibold text-emerald-400 font-mono">
+            <span>Workshops &amp; Best Practices</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. WORK EXPERIENCE & LEADERSHIP SECTION
+         =================================================================== -->
+    <section id="experience" class="py-20 px-4 sm:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
+      
+      <!-- Section Header -->
+      <div class="mb-14">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-purple-500/10 border border-purple-500/20 text-purple-400 font-mono text-xs uppercase tracking-wider mb-3">
+          <span>04</span>  CAREER &amp; INITIATIVES
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Work Experience &amp; Leadership</h2>
+        <!-- <p class="text-slate-400 mt-2 max-w-2xl text-base">Practical software engineering fellowships, student technical leadership, and practical institutes.</p> -->
+      </div>
+
+      <!-- Glowing Vertical Timeline -->
+      <div class="relative max-w-4xl mx-auto">
+        
+        <!-- Timeline Line -->
+        <div class="timeline-line"></div>
+
+        <div class="space-y-12">
+          
+          <!-- Experience 1: DEPI -->
+          <div class="timeline-item relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-12 items-start">
+            <div class="timeline-node"></div>
+            
+            <!-- Left Side / Meta (Desktop) -->
+            <div class="md:text-right space-y-1 md:pr-4">
+              <span class="px-3 py-1 rounded-md bg-blue-500/20 text-blue-300 font-mono text-xs font-bold border border-blue-500/40 inline-block">
+                July 2026 – Present
+              </span>
+              <div class="text-lg font-bold text-white pt-1">Full-Stack .NET Trainee</div>
+              <div class="text-sm font-semibold text-blue-400">Digital Egypt Pioneers Initiative (DEPI)</div>
+              <div class="text-xs text-slate-400">MCIT Fellowship • Egypt</div>
+            </div>
+
+            <!-- Right Side / Card (Desktop) -->
+            <div class="glass-card rounded-2xl p-6 mt-3 md:mt-0 border-blue-500/25">
+              <p class="text-slate-200 text-sm leading-relaxed mb-4">
+                Participating in an intensive software engineering program focused on enterprise .NET solutions, C#, ASP.NET Core, and scalable architectures.
+              </p>
+              <ul class="space-y-2 text-xs text-slate-300">
+                <li class="flex items-start gap-2">
+                  <span class="text-blue-400 mt-0.5">✦</span>
+                  <span>Building robust enterprise web services using ASP.NET Core and Entity Framework Core.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-blue-400 mt-0.5">✦</span>
+                  <span>Adopting clean architecture, repository patterns, and relational database best practices.</span>
+                </li>
+              </ul>
+              <div class="mt-4 pt-3 border-t border-slate-800/80 flex flex-wrap gap-1.5">
+                <span class="tech-pill-badge text-[10px]">C#</span>
+                <span class="tech-pill-badge text-[10px]">ASP.NET Core</span>
+                <span class="tech-pill-badge text-[10px]">EF Core</span>
+                <span class="tech-pill-badge text-[10px]">SQL Server</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience 2: NTI -->
+          <div class="timeline-item relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-12 items-start">
+            <div class="timeline-node"></div>
+            
+            <!-- Left Side / Card (Swapped for zigzag on Desktop) -->
+            <div class="order-2 md:order-1 glass-card rounded-2xl p-6 mt-3 md:mt-0 border-emerald-500/25">
+              <p class="text-slate-200 text-sm leading-relaxed mb-4">
+                Completed practical training focused on modern front-end web development at the National Telecommunication Institute.
+              </p>
+              <ul class="space-y-2 text-xs text-slate-300">
+                <li class="flex items-start gap-2">
+                  <span class="text-emerald-400 mt-0.5">✦</span>
+                  <span>Mastered responsive web design, semantic HTML, modern CSS layouts (Flexbox/Grid), JavaScript DOM manipulation, and cross-browser compatibility.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-emerald-400 mt-0.5">✦</span>
+                  <span>Built interactive client-side components and collaborated on real-world practical web projects (including Coffee Hunter).</span>
+                </li>
+              </ul>
+              <div class="mt-4 pt-3 border-t border-slate-800/80 flex flex-wrap gap-1.5">
+                <span class="tech-pill-badge text-[10px]">HTML5 &amp; CSS3</span>
+                <span class="tech-pill-badge text-[10px]">JavaScript DOM</span>
+                <span class="tech-pill-badge text-[10px]">Responsive Layouts</span>
+                <span class="tech-pill-badge text-[10px]">Web APIs</span>
+              </div>
+            </div>
+
+            <!-- Right Side / Meta (Desktop) -->
+            <div class="order-1 md:order-2 space-y-1 md:pl-4">
+              <span class="px-3 py-1 rounded-md bg-emerald-500/20 text-emerald-300 font-mono text-xs font-bold border border-emerald-500/40 inline-block">
+                Apr 2026 – May 2026
+              </span>
+              <div class="text-lg font-bold text-white pt-1">Front-End Web Developer Trainee</div>
+              <div class="text-sm font-semibold text-emerald-400">National Telecommunication Institute (NTI)</div>
+              <div class="text-xs text-slate-400">Practical Training Program</div>
+            </div>
+          </div>
+
+          <!-- Experience 3: Masaar Student Team -->
+          <div class="timeline-item relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-12 items-start">
+            <div class="timeline-node"></div>
+            
+            <!-- Left Side / Meta (Desktop) -->
+            <div class="md:text-right space-y-1 md:pr-4">
+              <span class="px-3 py-1 rounded-md bg-purple-500/20 text-purple-300 font-mono text-xs font-bold border border-purple-500/40 inline-block">
+                Apr 2026 – Present
+              </span>
+              <div class="text-lg font-bold text-white pt-1">Founder &amp; Team Leader</div>
+              <div class="text-sm font-semibold text-purple-400">Masaar Student Team</div>
+              <div class="text-xs text-slate-400">Sohag University, Egypt</div>
+            </div>
+
+            <!-- Right Side / Card (Desktop) -->
+            <div class="glass-card rounded-2xl p-6 mt-3 md:mt-0 border-purple-500/25">
+              <p class="text-slate-200 text-sm leading-relaxed mb-4">
+                Founded and led a technical team at Sohag University to mentor students in programming, host tech bootcamps, and facilitate project showcases.
+              </p>
+              <ul class="space-y-2 text-xs text-slate-300">
+                <li class="flex items-start gap-2">
+                  <span class="text-purple-400 mt-0.5">✦</span>
+                  <span>Mentoring fellow students in fundamental programming, software design, and web fundamentals.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-purple-400 mt-0.5">✦</span>
+                  <span>Organizing coding sessions, peer reviews, and student-led software exhibitions.</span>
+                </li>
+              </ul>
+              <div class="mt-4 pt-3 border-t border-slate-800/80 flex flex-wrap gap-1.5">
+                <span class="tech-pill-badge text-[10px]">Team Leadership</span>
+                <span class="tech-pill-badge text-[10px]">Developer Mentorship</span>
+                <span class="tech-pill-badge text-[10px]">Community Building</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. FEATURED PROJECTS SECTION
+         =================================================================== -->
+    <section id="projects" class="py-20 px-4 sm:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-500/10 border border-blue-500/20 text-blue-400 font-mono text-xs uppercase tracking-wider mb-3">
+            <span>05</span>  REAL-WORLD IMPLEMENTATIONS
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Featured Projects</h2>
+          <!-- <p class="text-slate-400 mt-2 max-w-xl text-base">Key systems demonstrating full-stack engineering, N-Tier architecture, and clean front-end UI.</p> -->
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="flex flex-wrap items-center gap-2 p-1.5 rounded-xl bg-slate-900/80 border border-indigo-500/20 backdrop-blur-md">
+          <button class="project-filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white border border-blue-400 shadow-[0_0_15px_rgba(59,130,246,0.5)] transition-all" data-filter="all">All</button>
+          <button class="project-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900/60 text-slate-300 border border-indigo-500/25 hover:text-white transition-all" data-filter="dotnet">ASP.NET Core</button>
+          <button class="project-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900/60 text-slate-300 border border-indigo-500/25 hover:text-white transition-all" data-filter="php">PHP &amp; MySQL</button>
+          <button class="project-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900/60 text-slate-300 border border-indigo-500/25 hover:text-white transition-all" data-filter="frontend">Front-End</button>
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- PROJECT 1: TechXpress — E-Commerce Platform -->
+        <article class="project-item project-card" data-category="dotnet fullstack">
+          <div class="project-image-wrapper">
+            <span class="project-category-badge">ASP.NET Core MVC &amp; Stripe</span>
+            <img src="assets/images/Bookito.png" alt="TechXpress E-Commerce Platform Preview" width="800" height="500" loading="lazy">
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white hover:text-blue-400 transition-colors">
+                BOOKITO — E-Commerce Platform
+              </h3>
+              <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                Led a 6-member developer team to build a scalable e-commerce platform using ASP.NET Core MVC and N-Tier Architecture. Integrated Stripe API for secure transactions and managed complex product databases using SQL Server &amp; EF Core.
+              </p>
+              <!-- Tech Tags -->
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="tech-pill-badge text-[11px]">C#</span>
+                <span class="tech-pill-badge text-[11px]">ASP.NET Core MVC</span>
+                <span class="tech-pill-badge text-[11px]">EF Core</span>
+                <span class="tech-pill-badge text-[11px]">SQL Server</span>
+                <span class="tech-pill-badge text-[11px]">Stripe API</span>
+                <span class="tech-pill-badge text-[11px]">Bootstrap</span>
+              </div>
+            </div>
+
+            <!-- Card Action Footer -->
+            <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+              <button class="open-project-modal-btn text-xs font-bold text-blue-400 hover:text-blue-300 flex items-center gap-1.5" data-project="techxpress">
+                <span>View Details</span>
+                <span>↗</span>
+              </button>
+              <div class="flex items-center gap-2">
+                <a href="https://github.com/basem-mohamed-allam" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white text-xs font-mono flex items-center gap-1" aria-label="GitHub Code">
+                  <span>GitHub</span>
+                  <span>⌥</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2: KALI Pharmacy Management System -->
+        <article class="project-item project-card" data-category="php fullstack">
+          <div class="project-image-wrapper">
+            <span class="project-category-badge">PHP &amp; MySQL</span>
+            <img src="assets/images/Annotation 2026-05-18 083108 (2).png" alt="KALI Pharmacy Management System Preview" width="800" height="500" loading="lazy">
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white hover:text-purple-400 transition-colors">
+                KALI Pharmacy Management System
+              </h3>
+              <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                A full-featured desktop-friendly web app for pharmacy stock control, billing, customer management, and sales tracking. Engineered with a normalized relational database schema and reliable session authentication.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="tech-pill-badge text-[11px]">PHP</span>
+                <span class="tech-pill-badge text-[11px]">MySQL</span>
+                <span class="tech-pill-badge text-[11px]">JavaScript</span>
+                <span class="tech-pill-badge text-[11px]">HTML5</span>
+                <span class="tech-pill-badge text-[11px]">CSS3</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+              <button class="open-project-modal-btn text-xs font-bold text-purple-400 hover:text-purple-300 flex items-center gap-1.5" data-project="kali">
+                <span>View Details</span>
+                <span>↗</span>
+              </button>
+              <div class="flex items-center gap-2">
+                <a href="https://github.com/basem-mohamed-allam/kali-pharmacy" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white text-xs font-mono flex items-center gap-1" aria-label="GitHub Code">
+                  <span>GitHub</span>
+                  <span>⌥</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 3: Coffee Hunter -->
+        <article class="project-item project-card" data-category="frontend fullstack">
+          <div class="project-image-wrapper">
+            <span class="project-category-badge">Front-End &amp; Web APIs</span>
+            <img src="assets/images/image.png" alt="Coffee Hunter Platform Preview" width="800" height="500" loading="lazy">
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white hover:text-cyan-400 transition-colors">
+                Coffee Hunter
+              </h3>
+              <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                A modern web application developed during the NTI training program for coffee enthusiasts to discover and review local coffee spots. Features interactive client-side components and responsive layouts.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="tech-pill-badge text-[11px]">JavaScript</span>
+                <span class="tech-pill-badge text-[11px]">CSS3</span>
+                <span class="tech-pill-badge text-[11px]">HTML5</span>
+                <span class="tech-pill-badge text-[11px]">Frontend Web APIs</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+              <button class="open-project-modal-btn text-xs font-bold text-cyan-400 hover:text-cyan-300 flex items-center gap-1.5" data-project="coffeehunter">
+                <span>View Details</span>
+                <span>↗</span>
+              </button>
+              <div class="flex items-center gap-2">
+                <a href="https://beshoy-emad.github.io/Coffee/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-cyan-600/20 hover:bg-cyan-600/40 text-cyan-300 hover:text-white border border-cyan-500/30 text-xs font-semibold flex items-center gap-1 transition-all">
+                  <span>Live Demo</span>
+                  <span>🚀</span>
+                </a>
+                <a href="https://github.com/basem-mohamed-allam" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white text-xs font-mono flex items-center gap-1" aria-label="GitHub Code">
+                  <span>GitHub</span>
+                  <span>⌥</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 4: Khemet — Egyptian Tourism & Ancient Egypt Encyclopedia -->
+        <article class="project-item project-card" data-category="frontend fullstack">
+          <div class="project-image-wrapper">
+            <span class="project-category-badge">Tourism &amp; Cultural Heritage</span>
+            <img src="assets/images/Egyptian Touris.png" alt="Khemet Ancient Egypt Encyclopedia Preview" width="800" height="500" loading="lazy">
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white hover:text-amber-400 transition-colors">
+                Khemet — Egyptian Tourism Portal
+              </h3>
+              <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                An immersive historical portal and tourism encyclopedia for Ancient Egypt. Features chronological dynasty timelines, pharaoh archives, custom cursor physics, and rich audiovisual discovery.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="tech-pill-badge text-[11px]">Bootstrap 5</span>
+                <span class="tech-pill-badge text-[11px]">JavaScript (ES6+)</span>
+                <span class="tech-pill-badge text-[11px]">CSS3 Custom Theme</span>
+                <span class="tech-pill-badge text-[11px]">Responsive UI</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+              <button class="open-project-modal-btn text-xs font-bold text-amber-400 hover:text-amber-300 flex items-center gap-1.5" data-project="tourism">
+                <span>View Details</span>
+                <span>↗</span>
+              </button>
+              <div class="flex items-center gap-2">
+                <a href="projects/egyptian-tourism/index.html" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-amber-600/20 hover:bg-amber-600/40 text-amber-300 hover:text-white border border-amber-500/30 text-xs font-semibold flex items-center gap-1 transition-all">
+                  <span>Live Demo</span>
+                  <span>🚀</span>
+                </a>
+                <a href="https://github.com/basem-mohamed-allam" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white text-xs font-mono flex items-center gap-1" aria-label="GitHub Code">
+                  <span>GitHub</span>
+                  <span>⌥</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 5: Rewaya — Majestic Luxury Resort -->
+        <article class="project-item project-card" data-category="frontend fullstack">
+          <div class="project-image-wrapper">
+            <span class="project-category-badge">Luxury Hospitality &amp; Booking</span>
+            <img src="assets/images/re1.png" alt="Rewaya Majestic Luxury Resort Preview" width="800" height="500" loading="lazy">
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white hover:text-emerald-400 transition-colors">
+                Rewaya — Majestic Luxury Resort
+              </h3>
+              <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                An ultra-luxury hospitality web experience engineered with gold cyber aesthetic. Includes an interactive room reservation widget, villa showcases, dining experiences, and immersive storytelling.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="tech-pill-badge text-[11px]">Bootstrap 5</span>
+                <span class="tech-pill-badge text-[11px]">JavaScript (ES6+)</span>
+                <span class="tech-pill-badge text-[11px]">Dark Luxe Design</span>
+                <span class="tech-pill-badge text-[11px]">Interactive Booking</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+              <button class="open-project-modal-btn text-xs font-bold text-emerald-400 hover:text-emerald-300 flex items-center gap-1.5" data-project="rewaya">
+                <span>View Details</span>
+                <span>↗</span>
+              </button>
+              <div class="flex items-center gap-2">
+                <a href="projects/rewaya/index.html" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/40 text-emerald-300 hover:text-white border border-emerald-500/30 text-xs font-semibold flex items-center gap-1 transition-all">
+                  <span>Live Demo</span>
+                  <span>🚀</span>
+                </a>
+                <a href="https://github.com/basem-mohamed-allam" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white text-xs font-mono flex items-center gap-1" aria-label="GitHub Code">
+                  <span>GitHub</span>
+                  <span>⌥</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 6: iPhone 13 Pro Max Interactive Showcase
+        <article class="project-item project-card" data-category="frontend">
+          <div class="project-image-wrapper">
+            <span class="project-category-badge">Interactive Product App</span>
+            <img src="assets/images/image copy 2.png" alt="iPhone 13 Pro Max Interactive Showcase Preview" width="800" height="500" loading="lazy">
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-white hover:text-indigo-400 transition-colors">
+                iPhone 13 Pro Max Showcase
+              </h3>
+              <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                A dynamic interactive product showcase enabling real-time colorway switching between Sierra Blue, Graphite, Silver, Gold, and Alpine Red with synchronized DOM canvas rendering.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="tech-pill-badge text-[11px]">JavaScript (ES6+)</span>
+                <span class="tech-pill-badge text-[11px]">HTML5</span>
+                <span class="tech-pill-badge text-[11px]">CSS3 Animation</span>
+                <span class="tech-pill-badge text-[11px]">Dynamic Color Sync</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+              <button class="open-project-modal-btn text-xs font-bold text-indigo-400 hover:text-indigo-300 flex items-center gap-1.5" data-project="iphoneshowcase">
+                <span>View Details</span>
+                <span>↗</span>
+              </button>
+              <div class="flex items-center gap-2">
+                <a href="projects/iphone-showcase/index.html" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-indigo-600/20 hover:bg-indigo-600/40 text-indigo-300 hover:text-white border border-indigo-500/30 text-xs font-semibold flex items-center gap-1 transition-all">
+                  <span>Live Demo</span>
+                  <span>🚀</span>
+                </a>
+                <a href="https://github.com/basem-mohamed-allam" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white text-xs font-mono flex items-center gap-1" aria-label="GitHub Code">
+                  <span>GitHub</span>
+                  <span>⌥</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article> -->
+
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. EDUCATION & CERTIFICATIONS SECTION
+         =================================================================== -->
+    <section id="education" class="py-20 px-4 sm:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
+      
+      <!-- Section Header -->
+      <div class="mb-14">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-purple-500/10 border border-purple-500/20 text-purple-400 font-mono text-xs uppercase tracking-wider mb-3">
+          <span>06</span>  FORMAL CREDENTIALS
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Education &amp; Certifications</h2>
+        <!-- <p class="text-slate-400 mt-2 max-w-2xl text-base">Academic computer science degree and certified professional software tracks.</p> -->
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Primary Degree Card (Left 6 cols) -->
+        <div class="lg:col-span-6 glass-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between border-blue-500/30 glow-border">
+          <div>
+            <div class="flex items-center justify-between gap-4 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-blue-500/20 text-blue-300 border border-blue-500/40">
+                UNDERGRADUATE DEGREE
+              </span>
+              <span class="font-mono text-xs text-slate-400">Expected: June 2027</span>
+            </div>
+
+            <h3 class="text-xl sm:text-2xl font-black text-white">B.Sc. in Computer Science &amp; Statistics</h3>
+            <div class="text-base font-semibold text-blue-400 mt-1">Sohag University, Egypt</div>
+
+            <p class="text-slate-300 text-sm mt-5 leading-relaxed">
+              Comprehensive university curriculum combining statistical analysis, data structures, algorithms, discrete mathematics, and object-oriented software engineering principles.
+            </p>
+
+            <div class="mt-6 pt-5 border-t border-slate-800/80">
+              <div class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Academic Highlights</div>
+              <div class="flex flex-wrap gap-2">
+                <span class="tech-pill-badge text-xs">Data Structures</span>
+                <span class="tech-pill-badge text-xs">Algorithms</span>
+                <span class="tech-pill-badge text-xs">Statistical Analysis</span>
+                <span class="tech-pill-badge text-xs">Relational Database Systems</span>
+                <span class="tech-pill-badge text-xs">OOP Principles</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 flex items-center justify-between text-xs text-slate-400">
+            <span>Third-Year Undergraduate</span>
+            <span class="text-emerald-400 font-mono font-semibold">Standing: Excellent (A+)</span>
+          </div>
+        </div>
+
+        <!-- Certifications Cards (Right 6 cols) -->
+        <div class="lg:col-span-6 space-y-4">
+          
+          <!-- Cert 1: ITI OOP & Linux Administration -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6 border-cyan-500/30 hover:border-cyan-400 transition-all">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-cyan-600/20 border border-cyan-500/40 flex items-center justify-center text-cyan-400 font-black text-sm">
+                  ITI
+                </div>
+                <div>
+                  <h4 class="text-base sm:text-lg font-bold text-white">OOP &amp; Linux Administration</h4>
+                  <div class="text-xs text-cyan-300 font-medium">Information Technology Institute (ITI)</div>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-md bg-cyan-500/20 text-cyan-300 font-mono text-[11px] font-bold">COMPLETED</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 mt-3 leading-relaxed">
+              Completed intensive Object-Oriented Programming (OOP) covering class design, encapsulation, inheritance, polymorphism, and abstraction, along with foundational Linux Administration, file hierarchies, permissions, and shell utilities.
+            </p>
+          </div>
+
+          <!-- Cert 2: DEPI Full-Stack .NET -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6 border-purple-500/30 hover:border-purple-400 transition-all">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-purple-600/20 border border-purple-500/40 flex items-center justify-center text-purple-400 font-black text-sm">
+                  .NET
+                </div>
+                <div>
+                  <h4 class="text-base sm:text-lg font-bold text-white">Full-Stack .NET Track Certificate</h4>
+                  <div class="text-xs text-purple-300 font-medium">Digital Egypt Pioneers Initiative (DEPI)</div>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-md bg-purple-500/20 text-purple-300 font-mono text-[11px] font-bold">FELLOWSHIP</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 mt-3 leading-relaxed">
+              Intensive software engineering training focused on enterprise .NET solutions, C#, ASP.NET Core, Entity Framework Core, SQL Server, and scalable architectures.
+            </p>
+          </div>
+
+          <!-- Cert 3: NTI Front-End Web Development -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6 border-emerald-500/30 hover:border-emerald-400 transition-all">
+            <div class="flex items-start justify-between gap-3 mb-2">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-emerald-600/20 border border-emerald-500/40 flex items-center justify-center text-emerald-400 font-black text-sm">
+                  NTI
+                </div>
+                <div>
+                  <h4 class="text-base sm:text-lg font-bold text-white">Front-End Web Development Certificate</h4>
+                  <div class="text-xs text-emerald-300 font-medium">National Telecommunication Institute (NTI)</div>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/20 text-emerald-300 font-mono text-[11px] font-bold">VERIFIED</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 mt-3 leading-relaxed">
+              Practical training covering responsive design, semantic HTML, modern CSS layouts (Flexbox/Grid), JavaScript DOM manipulation, and cross-browser compatibility.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Verified Certificates Visual Gallery (All 9 Actual Certificate Images) -->
+      <div class="mt-16 pt-12 border-t border-slate-800/60">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-500/10 border border-blue-500/20 text-blue-400 font-mono text-xs uppercase tracking-wider mb-2.5">
+              <span>06.1</span>  VERIFIED CREDENTIALS
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">Certificates Gallery</h3>
+            <!-- <p class="text-slate-400 mt-1.5 text-sm sm:text-base">Click any certificate to preview it in full resolution.</p> -->
+          </div>
+          <span class="inline-flex items-center gap-2 self-start sm:self-auto px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-blue-500/30 text-blue-300 font-mono text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-blue-400"></span>
+            9 Certificates
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Certificate 1: NTI Web Designer -->
+          <button type="button" class="cert-card"
+            data-cert-index="0"
+            data-cert-src="assets/images/certificates/cert-nti-web-designer.jpg"
+            data-cert-title="Web Designer — Digital Egypt Youth Program"
+            data-cert-issuer="National Telecommunication Institute (NTI) · MCIT"
+            data-cert-meta="Jan 27 – Apr 7, 2026 · 90 hrs Technical + 30 hrs Freelancing · Score: 100% · ID: 195399">
+            <div class="cert-thumb-wrapper">
+              <img src="assets/images/certificates/cert-nti-web-designer.jpg" alt="NTI Web Designer Certificate — Bassem Mohamed Allam" class="cert-thumb-img" loading="lazy">
+              <div class="cert-thumb-overlay">
+                <span class="cert-view-pill">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"/></svg>
+                  View Certificate
+                </span>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-mono text-[10px] font-bold uppercase tracking-wider">NTI · MCIT</span>
+                  <span class="font-mono text-[11px] text-slate-400">2026</span>
+                </div>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">Web Designer (Digital Egypt Youth)</h4>
+                <p class="text-xs text-slate-400 mt-1">National Telecommunication Institute</p>
+              </div>
+              <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>120 hrs · Score 100%</span>
+                <span class="text-blue-400">ID: 195399</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- Certificate 2: ITI React JS -->
+          <button type="button" class="cert-card"
+            data-cert-index="1"
+            data-cert-src="assets/images/certificates/cert-iti-react.jpg"
+            data-cert-title="React JS — Certificate of Completion"
+            data-cert-issuer="Information Technology Institute (ITI · Mahara-Tech)"
+            data-cert-meta="May 12, 2026 · 6 Hours, 25 Minutes · Verification Code: eE6QhPXLuF">
+            <div class="cert-thumb-wrapper">
+              <img src="assets/images/certificates/cert-iti-react.jpg" alt="ITI Mahara-Tech React JS Certificate — Bassem Mohamed Allam" class="cert-thumb-img" loading="lazy">
+              <div class="cert-thumb-overlay">
+                <span class="cert-view-pill">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"/></svg>
+                  View Certificate
+                </span>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-blue-500/15 border border-blue-500/30 text-blue-300 font-mono text-[10px] font-bold uppercase tracking-wider">ITI · Mahara-Tech</span>
+                  <span class="font-mono text-[11px] text-slate-400">May 2026</span>
+                </div>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">React JS Development</h4>
+                <p class="text-xs text-slate-400 mt-1">Information Technology Institute</p>
+              </div>
+              <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>6h 25m Course</span>
+                <span class="text-blue-400">eE6QhPXLuF</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- Certificate 3: ITI JavaScript -->
+          <button type="button" class="cert-card"
+            data-cert-index="2"
+            data-cert-src="assets/images/certificates/cert-iti-javascript.jpg"
+            data-cert-title="JavaScript — Certificate of Completion"
+            data-cert-issuer="Information Technology Institute (ITI · Mahara-Tech)"
+            data-cert-meta="Jan 18, 2026 · 7 Hours · Verification Code: 4limzNJLyq">
+            <div class="cert-thumb-wrapper">
+              <img src="assets/images/certificates/cert-iti-javascript.jpg" alt="ITI Mahara-Tech JavaScript Certificate — Bassem Mohamed Allam" class="cert-thumb-img" loading="lazy">
+              <div class="cert-thumb-overlay">
+                <span class="cert-view-pill">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"/></svg>
+                  View Certificate
+                </span>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-blue-500/15 border border-blue-500/30 text-blue-300 font-mono text-[10px] font-bold uppercase tracking-wider">ITI · Mahara-Tech</span>
+                  <span class="font-mono text-[11px] text-slate-400">Jan 2026</span>
+                </div>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">JavaScript Programming</h4>
+                <p class="text-xs text-slate-400 mt-1">Information Technology Institute</p>
+              </div>
+              <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>7h Course</span>
+                <span class="text-blue-400">4limzNJLyq</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- Certificate 4: Masaar HTML & CSS Camp Team Leader & Mentor -->
+          <button type="button" class="cert-card"
+            data-cert-index="3"
+            data-cert-src="assets/images/certificates/cert-masaar-mentor.jpg"
+            data-cert-title="Team Leader & Mentor — HTML & CSS Camp"
+            data-cert-issuer="Masaar Team · Faculty of Science, Sohag University"
+            data-cert-meta="Feb 16 – Apr 23, 2026 · Certificate of Appreciation for Leadership & Mentorship">
+            <div class="cert-thumb-wrapper">
+              <img src="assets/images/certificates/cert-masaar-mentor.jpg" alt="Masaar Team Leader and Mentor Certificate — Bassem Mohamed Allam" class="cert-thumb-img" loading="lazy">
+              <div class="cert-thumb-overlay">
+                <span class="cert-view-pill">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"/></svg>
+                  View Certificate
+                </span>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 font-mono text-[10px] font-bold uppercase tracking-wider">Masaar · Sohag Univ</span>
+                  <span class="font-mono text-[11px] text-slate-400">2026</span>
+                </div>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">Team Leader &amp; Mentor — HTML &amp; CSS Camp</h4>
+                <p class="text-xs text-slate-400 mt-1">Faculty of Science, Sohag University</p>
+              </div>
+              <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>Leadership Award</span>
+                <span class="text-blue-400">Feb – Apr 2026</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- Certificate 5: Creativa Generative AI -->
+          <button type="button" class="cert-card"
+            data-cert-index="4"
+            data-cert-src="assets/images/certificates/cert-creativa-genai.jpg"
+            data-cert-title="Generative AI — Certificate of Appreciation"
+            data-cert-issuer="Creativa · ITIDA · TIEC · EdVentures · Right Solutions"
+            data-cert-meta="Dec 13 – Dec 15, 2025 · 21 Hours · Certificate Code: CHS20303">
+            <div class="cert-thumb-wrapper">
+              <img src="assets/images/certificates/cert-creativa-genai.jpg" alt="Creativa ITIDA Generative AI Certificate — Bassem Mohamed Allam" class="cert-thumb-img" loading="lazy">
+              <div class="cert-thumb-overlay">
+                <span class="cert-view-pill">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"/></svg>
+                  View Certificate
+                </span>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-sky-500/15 border border-sky-500/30 text-sky-300 font-mono text-[10px] font-bold uppercase tracking-wider">Creativa · ITIDA</span>
+                  <span class="font-mono text-[11px] text-slate-400">Dec 2025</span>
+                </div>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">Generative AI Bootcamp</h4>
+                <p class="text-xs text-slate-400 mt-1">ITIDA · TIEC · EdVentures</p>
+              </div>
+              <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>21h Program</span>
+                <span class="text-blue-400">CHS20303</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- Certificate 6: Creativa Employment Skills Bootcamp -->
+          <button type="button" class="cert-card"
+            data-cert-index="5"
+            data-cert-src="assets/images/certificates/cert-creativa-employment.jpg"
+            data-cert-title="Employment Skills Bootcamp — Certificate of Appreciation"
+            data-cert-issuer="Creativa · ITIDA · TIEC · EdVentures · Right Solutions"
+            data-cert-meta="Dec 21 – Dec 23, 2025 · 21 Hours · Certificate Code: CHS20804">
+            <div class="cert-thumb-wrapper">
+              <img src="assets/images/certificates/cert-creativa-employment.jpg" alt="Creativa ITIDA Employment Skills Bootcamp Certificate — Bassem Mohamed Allam" class="cert-thumb-img" loading="lazy">
+              <div class="cert-thumb-overlay">
+                <span class="cert-view-pill">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"/></svg>
+                  View Certificate
+                </span>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-sky-500/15 border border-sky-500/30 text-sky-300 font-mono text-[10px] font-bold uppercase tracking-wider">Creativa · ITIDA</span>
+                  <span class="font-mono text-[11px] text-slate-400">Dec 2025</span>
+                </div>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">Employment Skills Bootcamp</h4>
+                <p class="text-xs text-slate-400 mt-1">ITIDA · TIEC · EdVentures</p>
+              </div>
+              <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>21h Program</span>
+                <span class="text-blue-400">CHS20804</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- Certificate 7: Masaar CS50 Programming Fundamentals -->
+          <button type="button" class="cert-card"
+            data-cert-index="6"
+            data-cert-src="assets/images/certificates/cert-masaar-cs50.jpg"
+            data-cert-title="CS50 Programming Fundamentals — Certificate of Training"
+            data-cert-issuer="Masaar Team · Faculty of Science, Sohag University"
+            data-cert-meta="Feb 27 – May 2, 2025 · Research Group Training Program">
+            <div class="cert-thumb-wrapper">
+              <img src="assets/images/certificates/cert-masaar-cs50.jpg" alt="Masaar CS50 Programming Fundamentals Certificate — Bassem Mohamed Allam" class="cert-thumb-img" loading="lazy">
+              <div class="cert-thumb-overlay">
+                <span class="cert-view-pill">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"/></svg>
+                  View Certificate
+                </span>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 font-mono text-[10px] font-bold uppercase tracking-wider">Masaar · Sohag Univ</span>
+                  <span class="font-mono text-[11px] text-slate-400">2025</span>
+                </div>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">CS50 Programming Fundamentals</h4>
+                <p class="text-xs text-slate-400 mt-1">Faculty of Science, Sohag University</p>
+              </div>
+              <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>Training Program</span>
+                <span class="text-blue-400">Feb – May 2025</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- Certificate 8: Microsoft Student Ambassadors Excel Essentials -->
+          <button type="button" class="cert-card"
+            data-cert-index="7"
+            data-cert-src="assets/images/certificates/cert-microsoft-excel.jpg"
+            data-cert-title="Excel Essentials — Microsoft Student Ambassadors"
+            data-cert-issuer="Microsoft Student Ambassadors"
+            data-cert-meta="December 4, 2026 · Presented by Aliaa Nasser — Associate Student Ambassador">
+            <div class="cert-thumb-wrapper">
+              <img src="assets/images/certificates/cert-microsoft-excel.jpg" alt="Microsoft Student Ambassadors Excel Essentials Certificate — Bassem Mohammed" class="cert-thumb-img" loading="lazy">
+              <div class="cert-thumb-overlay">
+                <span class="cert-view-pill">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"/></svg>
+                  View Certificate
+                </span>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-mono text-[10px] font-bold uppercase tracking-wider">Microsoft</span>
+                  <span class="font-mono text-[11px] text-slate-400">Dec 2026</span>
+                </div>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">Excel Essentials Workshop</h4>
+                <p class="text-xs text-slate-400 mt-1">Microsoft Student Ambassadors</p>
+              </div>
+              <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>Workshop Certificate</span>
+                <span class="text-blue-400">Dec 4, 2026</span>
+              </div>
+            </div>
+          </button>
+
+          <!-- Certificate 9: Sohag University ICDL Modules -->
+          <button type="button" class="cert-card"
+            data-cert-index="8"
+            data-cert-src="assets/images/certificates/cert-sohag-icdl.jpg"
+            data-cert-title="ICDL Modules — Training Course Certificate"
+            data-cert-issuer="Sohag University · General Administration of Youth Welfare"
+            data-cert-meta="October – November 2024 · IT, Windows, Word, Excel, Access, PowerPoint, Internet">
+            <div class="cert-thumb-wrapper">
+              <img src="assets/images/certificates/cert-sohag-icdl.jpg" alt="Sohag University ICDL Training Certificate — Basem Mohamed Allam" class="cert-thumb-img" loading="lazy">
+              <div class="cert-thumb-overlay">
+                <span class="cert-view-pill">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"/></svg>
+                  View Certificate
+                </span>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-md bg-amber-500/15 border border-amber-500/30 text-amber-300 font-mono text-[10px] font-bold uppercase tracking-wider">Sohag Univ</span>
+                  <span class="font-mono text-[11px] text-slate-400">2024</span>
+                </div>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">ICDL Modules Training</h4>
+                <p class="text-xs text-slate-400 mt-1">Central Information Network</p>
+              </div>
+              <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>7 Core Modules</span>
+                <span class="text-blue-400">Oct – Nov 2024</span>
+              </div>
+            </div>
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. TESTIMONIALS SECTION
+         =================================================================== -->
+    <section id="testimonials" class="py-20 px-4 sm:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
+      
+      <!-- Section Header -->
+      <div class="flex items-center justify-between mb-12">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-amber-500/10 border border-amber-500/20 text-amber-400 font-mono text-xs uppercase tracking-wider mb-3">
+            <span>07</span>  PEER REVIEWS
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">What People Say</h2>
+          <!-- <p class="text-slate-400 mt-2 max-w-xl text-base">Authentic feedback from project teammates, student initiative members, and training mentors.</p> -->
+        </div>
+
+        <!-- Carousel Controls -->
+        <div class="flex items-center gap-2">
+          <button id="carousel-prev" class="w-10 h-10 rounded-xl bg-slate-900/80 border border-indigo-500/30 flex items-center justify-center text-slate-300 hover:text-white hover:border-blue-400 transition-all" aria-label="Previous Testimonial">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <button id="carousel-next" class="w-10 h-10 rounded-xl bg-slate-900/80 border border-indigo-500/30 flex items-center justify-center text-slate-300 hover:text-white hover:border-blue-400 transition-all" aria-label="Next Testimonial">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Testimonials Carousel Track -->
+      <div class="carousel-container">
+        <div id="testimonials-track" class="carousel-track">
+          
+          <!-- Testimonial 1: Mohamed El-Sayed -->
+          <div class="carousel-slide testimonial-slide">
+            <div class="glass-card rounded-2xl p-6 sm:p-7 h-full flex flex-col justify-between border-blue-500/30">
+              <div>
+                <div class="flex items-center gap-1 text-amber-400 text-sm mb-4">
+                  ★★★★★
+                </div>
+                <p class="text-slate-200 text-sm sm:text-base italic leading-relaxed">
+                  "Bassem is an extraordinary leader and a highly skilled developer. His ability to break down complex architectural concepts and guide a team of 6 engineers during the TechXpress project was instrumental to our success."
+                </p>
+              </div>
+              <div class="pt-5 mt-6 border-t border-slate-800/80 flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-full bg-blue-600/30 border border-blue-400/50 flex items-center justify-center font-bold text-sm text-blue-300">
+                  ME
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-white">Mohamed El-Sayed</div>
+                  <div class="text-xs text-slate-400">Software Engineer &amp; Project Teammate</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2: Habiba Ayman -->
+          <div class="carousel-slide testimonial-slide">
+            <div class="glass-card rounded-2xl p-6 sm:p-7 h-full flex flex-col justify-between border-purple-500/30">
+              <div>
+                <div class="flex items-center gap-1 text-amber-400 text-sm mb-4">
+                  ★★★★★
+                </div>
+                <p class="text-slate-200 text-sm sm:text-base italic leading-relaxed">
+                  "Working alongside Bassem in the Masaar initiative showed me how passionate he is about technology and mentorship. He doesn't just build great software; he empowers everyone around him to grow."
+                </p>
+              </div>
+              <div class="pt-5 mt-6 border-t border-slate-800/80 flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-full bg-purple-600/30 border border-purple-400/50 flex items-center justify-center font-bold text-sm text-purple-300">
+                  HA
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-white">Habiba Ayman</div>
+                  <div class="text-xs text-slate-400">Front-End Developer &amp; Masaar Core Member</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3: NTI Program Instructor / Mentor -->
+          <div class="carousel-slide testimonial-slide">
+            <div class="glass-card rounded-2xl p-6 sm:p-7 h-full flex flex-col justify-between border-emerald-500/30">
+              <div>
+                <div class="flex items-center gap-1 text-amber-400 text-sm mb-4">
+                  ★★★★★
+                </div>
+                <p class="text-slate-200 text-sm sm:text-base italic leading-relaxed">
+                  "Bassem demonstrated exceptional problem-solving skills during our NTI training. His front-end work is clean, efficient, and delivered with great attention to detail."
+                </p>
+              </div>
+              <div class="pt-5 mt-6 border-t border-slate-800/80 flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-full bg-emerald-600/30 border border-emerald-400/50 flex items-center justify-center font-bold text-sm text-emerald-300">
+                  NTI
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-white">NTI Program Instructor / Mentor</div>
+                  <div class="text-xs text-slate-400">National Telecommunication Institute</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Carousel Dots -->
+      <div id="carousel-dots" class="flex items-center justify-center gap-2 mt-6"></div>
+
+    </section>
+
+    <!-- ===================================================================
+         9. CONTACT SECTION & FOOTER
+         =================================================================== -->
+    <section id="contact" class="py-20 px-4 sm:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
+      
+      <!-- Section Header -->
+      <div class="mb-14">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-500/10 border border-blue-500/20 text-blue-400 font-mono text-xs uppercase tracking-wider mb-3">
+          <span>08</span>  GET IN TOUCH
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Let's Connect</h2>
+        <!-- <p class="text-slate-300 mt-2 max-w-2xl text-base sm:text-lg">
+          Have a project in mind, a business query, or just want to discuss .NET architecture? Let's connect!
+        </p> -->
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Contact Info Cards (Left 5 cols) -->
+        <div class="lg:col-span-5 space-y-4">
+          
+          <!-- Location Card: Sohag, Egypt -->
+          <div class="glass-card rounded-2xl p-6 border-purple-500/30">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-purple-500/20 border border-purple-500/30 flex items-center justify-center text-purple-400 text-xl">
+                📍
+              </div>
+              <div>
+                <div class="text-xs font-mono uppercase tracking-wider text-slate-400">LOCATION</div>
+                <div class="text-base font-bold text-white">Sohag, Egypt</div>
+                <div class="text-xs text-slate-400">Open for Local &amp; Remote Opportunities</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Email Card -->
+          <div class="glass-card rounded-2xl p-6 border-blue-500/30">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 text-xl">
+                ✉️
+              </div>
+              <div class="overflow-hidden">
+                <div class="text-xs font-mono uppercase tracking-wider text-slate-400">EMAIL ADDRESS</div>
+                <a href="mailto:b01102206962@gmail.com" class="text-sm sm:text-base font-bold text-white hover:text-blue-400 truncate block transition-colors">
+                  b01102206962@gmail.com
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Phone / WhatsApp Card -->
+          <div class="glass-card rounded-2xl p-6 border-emerald-500/30">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-xl">
+                📱
+              </div>
+              <div>
+                <div class="text-xs font-mono uppercase tracking-wider text-slate-400">PHONE &amp; WHATSAPP</div>
+                <a href="https://wa.me/201102206962" target="_blank" rel="noopener noreferrer" class="text-sm sm:text-base font-bold text-white hover:text-emerald-400 transition-colors">
+                  +20 110 220 6962
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links Card -->
+          <div class="glass-card rounded-2xl p-6 border-indigo-500/30">
+            <div class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-3">ONLINE PROFILES</div>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="https://github.com/BassemMohamedAllam" target="_blank" rel="noopener noreferrer" class="btn-glass-outline px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-2 hover:border-blue-400">
+                <span>GitHub</span>
+                <span>↗</span>
+              </a>
+              <a href="https://www.linkedin.com/in/bassem-mohamed-dev/" target="_blank" rel="noopener noreferrer" class="btn-glass-outline px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-2 hover:border-purple-400">
+                <span>LinkedIn</span>
+                <span>↗</span>
+              </a>
+              <a href="https://wa.me/201102206962" target="_blank" rel="noopener noreferrer" class="btn-glass-outline px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-2 hover:border-emerald-400">
+                <span>WhatsApp</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Contact Form (Right 7 cols) -->
+        <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-10 border-indigo-500/30 glow-border">
+          <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">Send a Message</h3>
+          <p class="text-slate-400 text-xs sm:text-sm mb-8">Feel free to reach out regarding .NET opportunities, projects, or community workshops.</p>
+
+          <form id="portfolio-contact-form" class="space-y-6">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <!-- Name Input -->
+              <div class="floating-input-group">
+                <input type="text" id="contact-name" class="floating-input" placeholder=" " required>
+                <label for="contact-name" class="floating-label">Your Name *</label>
+              </div>
+
+              <!-- Email Input -->
+              <div class="floating-input-group">
+                <input type="email" id="contact-email" class="floating-input" placeholder=" " required>
+                <label for="contact-email" class="floating-label">Email Address *</label>
+              </div>
+            </div>
+
+            <!-- Subject Input -->
+            <div class="floating-input-group">
+              <input type="text" id="contact-subject" class="floating-input" placeholder=" " required>
+              <label for="contact-subject" class="floating-label">Subject *</label>
+            </div>
+
+            <!-- Message Area -->
+            <div class="floating-input-group">
+              <textarea id="contact-message" rows="5" class="floating-input resize-none" placeholder=" " required></textarea>
+              <label for="contact-message" class="floating-label">Your Message *</label>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" id="contact-submit-btn" class="w-full btn-neon-gradient py-3.5 px-6 rounded-xl font-bold text-sm sm:text-base flex items-center justify-center gap-2 group">
+              <span>Send Message 🚀</span>
+              <svg class="w-5 h-5 ml-1 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </button>
+
+            <div class="text-center text-[11px] text-slate-500">
+              🔒 Messages are transmitted cleanly with instant confirmation.
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- FOOTER BOTTOM -->
+      <footer class="mt-24 pt-8 border-t border-slate-800/80 flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-slate-400">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-lg overflow-hidden p-0.5 bg-gradient-to-tr from-blue-600 via-indigo-500 to-purple-600 shadow-[0_0_12px_rgba(59,130,246,0.35)] flex items-center justify-center flex-shrink-0">
+            <img src="assets/images/brand-logo.png" alt="Bassem Mohamed Allam Logo" class="w-full h-full object-cover rounded-[6px]">
+          </div>
+          <div>
+            <span class="font-bold text-white">Bassem Mohamed Allam</span> — Full-Stack .NET Developer
+          </div>
+        </div>
+
+        <!-- Live Clock in Egypt -->
+        <div class="flex items-center gap-2 font-mono text-slate-400 bg-slate-900/60 px-3 py-1.5 rounded-lg border border-indigo-500/20">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Sohag, Egypt:</span>
+          <span id="egypt-clock" class="text-emerald-300 font-bold">10:07 PM (GMT+3)</span>
+        </div>
+
+        <div class="flex items-center gap-6">
+          <a href="#hero" class="hover:text-blue-400 transition-colors flex items-center gap-1">
+            <span>Back to top</span>
+            <span>↑</span>
+          </a>
+        </div>
+      </footer>
+
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       PROJECT DETAILS MODAL DEEP DIVE
+       ===================================================================== -->
+  <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-content p-6 sm:p-8">
+      
+      <!-- Modal Header -->
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-slate-800">
+        <div>
+          <span id="modal-project-badge" class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-blue-500/20 text-blue-300 border border-blue-500/30">
+            Category
+          </span>
+          <h3 id="modal-project-title" class="text-xl sm:text-2xl font-black text-white mt-2">Project Title</h3>
+          <div id="modal-project-subtitle" class="text-xs sm:text-sm text-slate-400 font-mono mt-0.5">Architecture Subtitle</div>
+        </div>
+        <button id="modal-close-btn" class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-slate-700 transition-all" aria-label="Close modal">
+          ✕
+        </button>
+      </div>
+
+      <!-- Modal Image -->
+      <div class="my-6 rounded-xl overflow-hidden border border-slate-700/60 bg-slate-950">
+        <img id="modal-project-img" src="" alt="Project Preview" class="w-full h-auto" width="800" height="500">
+      </div>
+
+      <!-- Modal Overview -->
+      <div class="space-y-4">
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-1">Architecture &amp; Overview</h4>
+          <p id="modal-project-overview" class="text-slate-300 text-sm leading-relaxed"></p>
+        </div>
+
+        <!-- Tech Stack Pill Group -->
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Technologies &amp; Libraries</h4>
+          <div id="modal-project-tech" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <!-- Key Engineering Highlights -->
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Engineering Highlights &amp; Leadership</h4>
+          <ul id="modal-project-highlights" class="space-y-2"></ul>
+        </div>
+      </div>
+
+      <!-- Modal Footer Action Buttons -->
+      <div class="pt-6 mt-6 border-t border-slate-800 flex items-center justify-between gap-4">
+        <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-glass-outline px-5 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 hover:border-blue-400">
+          <span>GitHub Source</span>
+          <span>↗</span>
+        </a>
+        <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-neon-gradient px-5 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2">
+          <span>Explore Repository</span>
+          <span>🚀</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       DOWNLOAD / VIEW CV MODAL
+       ===================================================================== -->
+  <div id="cv-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
+    <div class="modal-content p-6 sm:p-8 max-w-2xl">
+      <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+        <div>
+          <h3 id="cv-modal-title" class="text-xl font-bold text-white">Bassem Mohamed Allam — Resume</h3>
+          <div class="text-xs text-blue-400 font-mono">Full-Stack .NET Developer &amp; CS Student</div>
+        </div>
+        <button id="cv-modal-close" class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:text-white" aria-label="Close CV Modal">
+          ✕
+        </button>
+      </div>
+
+      <!-- CV Summary Sheet Preview -->
+      <div class="py-5 space-y-4 text-xs sm:text-sm text-slate-300 max-h-[55vh] overflow-y-auto pr-2">
+        <div class="p-4 rounded-xl bg-slate-950/80 border border-indigo-500/20 font-mono space-y-3">
+          <div class="text-blue-400 font-bold text-sm">PROFILE SUMMARY</div>
+          <p>
+            Third-year Computer Science &amp; Statistics student at Sohag University (Standing: Excellent / A+). Practical full-stack experience in React.js, PHP, MySQL, and C# / ASP.NET. Founder &amp; Technical Lead of 'Masaar' student initiative. Completed Object-Oriented Programming (OOP) and Linux Administration with Information Technology Institute (ITI). DEPI Full-Stack .NET Trainee.
+          </p>
+
+          <div class="text-purple-400 font-bold text-sm pt-2">CORE TECH STACK</div>
+          <p>
+            • Frontend: React.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap, Responsive Design.<br>
+            • Backend: C#, ASP.NET Core MVC, PHP, REST API Principles, N-Tier Architecture, OOP.<br>
+            • Databases &amp; Security: SQL Server, MySQL, Relational Database Design, Query Optimization, Session Auth.<br>
+            • Tools &amp; Systems: Git, GitHub, Linux Administration, VS Code, Visual Studio 2022, Postman, npm.
+          </p>
+
+          <div class="text-emerald-400 font-bold text-sm pt-2">EDUCATION &amp; CERTIFICATIONS</div>
+          <p>
+            • B.Sc. in Computer Science &amp; Statistics, Sohag University (Expected Graduation: 2027 | GPA: Excellent / A+)<br>
+            • Completed Object-Oriented Programming (OOP) | Information Technology Institute (ITI)<br>
+            • Linux Administration Coursework | Information Technology Institute (ITI)<br>
+            • Full-Stack .NET Track Fellow | Digital Egypt Pioneers Initiative (DEPI)<br>
+            • Frontend Web Development Graduate | National Telecommunication Institute (NTI)
+          </p>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="pt-5 border-t border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2">
+          <button id="cv-print-btn" class="btn-glass-outline px-3.5 py-2.5 rounded-xl text-xs font-bold flex items-center gap-1.5" aria-label="Print resume">
+            <span>🖨️ Print</span>
+          </button>
+          <a href="assets/docs/Bassem_Mohamed_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn-glass-outline px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 hover:border-blue-400 text-blue-300 hover:text-white transition-all">
+            <span>👁️ Open PDF</span>
+            <span>↗</span>
+          </a>
+        </div>
+        <a id="cv-direct-download-btn" href="assets/docs/Bassem_Mohamed_CV.pdf" download="Bassem_Mohamed_CV.pdf" class="btn-neon-gradient px-5 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 shadow-lg">
+          <span>📥 Download CV (PDF)</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       CERTIFICATE FULL-SIZE LIGHTBOX MODAL
+       ===================================================================== -->
+  <div id="cert-lightbox-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="cert-lightbox-title">
+    <div class="modal-content cert-lightbox-content p-5 sm:p-7">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-slate-800">
+        <div>
+          <span id="cert-lightbox-issuer" class="inline-block px-2.5 py-0.5 rounded-md text-[11px] font-mono font-bold bg-blue-500/15 text-blue-300 border border-blue-500/30">Issuer</span>
+          <h3 id="cert-lightbox-title" class="text-lg sm:text-xl font-bold text-white mt-2">Certificate Title</h3>
+          <p id="cert-lightbox-meta" class="text-xs text-slate-400 font-mono mt-0.5">Metadata</p>
+        </div>
+        <button id="cert-lightbox-close" type="button" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white hover:bg-slate-700 transition-colors flex-shrink-0" aria-label="Close Certificate Preview">
+          ✕
+        </button>
+      </div>
+
+      <div class="my-5 cert-lightbox-stage">
+        <img id="cert-lightbox-img" src="" alt="Full-size Certificate Preview">
+      </div>
+
+      <div class="pt-4 border-t border-slate-800 flex items-center justify-between gap-3">
+        <button id="cert-lightbox-prev" type="button" class="btn-glass-outline px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5" aria-label="Previous Certificate">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+          <span>Previous</span>
+        </button>
+        <span id="cert-lightbox-counter" class="text-xs font-mono text-slate-400">1 / 9</span>
+        <button id="cert-lightbox-next" type="button" class="btn-neon-gradient px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5" aria-label="Next Certificate">
+          <span>Next</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN SCRIPTS -->
+  <!-- Particle background script TEMPORARILY DISABLED — uncomment to re-enable -->
+  <!-- <script src="js/particles.js"></script> -->
+  <script src="js/main.js"></script>
+</body>
+</html>
